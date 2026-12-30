@@ -105,37 +105,39 @@ section[id]{scroll-margin-top:64px}
 @media (min-width: 861px){.barin .hdr-nav a{min-height:68px!important}.barin>a{font-size:20px!important}}
 .work-sec article{cursor:pointer}.work-sec article a.card-link::after{content:"";position:absolute;inset:0;border-radius:20px;z-index:1}.work-sec article a.card-link:focus-visible{outline:none}.work-sec article:focus-within{outline:3px solid #7FA6FF;outline-offset:3px}
 
-.plist{display:flex;flex-direction:column;gap:10px}
-.prow{display:grid;grid-template-columns:64px minmax(0,1.15fr) 0 minmax(0,1fr) 48px;align-items:center;gap:0 24px;padding:16px 16px 16px 24px;background:#16203A;border:1px solid rgba(255,255,255,.08);border-radius:20px;color:#FFFFFF;text-decoration:none;transition:border-color .25s,background .25s,box-shadow .25s}
+.plist{display:flex;flex-direction:column}
+.prow{display:block;padding:5px 0;color:#FFFFFF;text-decoration:none}
 .prow:hover,.prow:focus{color:#FFFFFF}
-.pnum{font-size:14px;color:#AEB7C9;font-variant-numeric:tabular-nums}
-.pnum{grid-column:1}.ptitle{grid-column:2}.pthumb{grid-column:3}.pcats{grid-column:4}.parrow{grid-column:5}
-.ptitle{display:flex;flex-direction:column;gap:6px;min-width:0}
-.ptitle h3{font-size:26px;line-height:1.2;font-weight:900;color:#FFFFFF}
-.pdesc{font-size:14px;line-height:1.5;color:#AEB7C9;display:none}
-.pthumb{display:none;width:220px;height:138px;border-radius:8px;overflow:hidden;background:#0E1525;position:relative}
+.pcard{display:grid;grid-template-columns:64px minmax(0,1.15fr) 0 minmax(0,1fr) 48px;align-items:center;gap:0 24px;height:96px;box-sizing:border-box;padding:16px 16px 16px 24px;background:#16203A;border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;transition:height .3s ease,border-color .25s,box-shadow .25s}
+.pnum{grid-column:1;font-size:14px;color:#AEB7C9;font-variant-numeric:tabular-nums}
+.ptitle{grid-column:2;display:flex;flex-direction:column;gap:6px;min-width:0}
+.ptitle h3{font-size:24px;line-height:1.2;font-weight:900;color:#FFFFFF;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pdesc{font-size:14px;line-height:1.5;color:#AEB7C9;display:none;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pthumb{grid-column:3;display:none;width:220px;height:138px;border-radius:8px;overflow:hidden;background:#0E1525;position:relative}
 .pthumb>img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .pthumb>.pz{zoom:.3667;width:600px;pointer-events:none}
-.pthumb>.pz>[role=img]{border-radius:0!important}
-.pcats{display:none;flex-direction:column;gap:10px;min-width:0}
+.pthumb>.pz>[data-r=img]{border-radius:0!important}
+.pcats{grid-column:4;display:none;flex-direction:column;gap:10px;min-width:0}
 .pcats b{font-size:13px;color:#FFFFFF}
 .ptags{display:flex;flex-wrap:wrap;gap:6px}
 .ptag{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:1px solid rgba(255,255,255,.22);border-radius:6px;font-size:12px;font-weight:700;color:#C3CAD8}
 .ptag.live{background:#2B44D6;border-color:#2B44D6;color:#FFFFFF}
 .ptag.nda{background:#0E1525;color:#FFFFFF}
-.parrow{width:46px;height:46px;border-radius:50%;border:1.5px solid #7FA6FF;color:#7FA6FF;display:inline-flex;align-items:center;justify-content:center;justify-self:end;transition:background .25s,color .25s,transform .25s}
-.plist:not(:hover):not(:focus-within) .prow:first-child,.prow:hover,.prow:focus-visible{grid-template-columns:64px minmax(0,1.15fr) 220px minmax(0,1fr) 48px;border-color:rgba(127,166,255,.55);box-shadow:0 0 0 1px rgba(127,166,255,.15),0 12px 32px rgba(0,0,0,.25);outline:none}
-.plist:not(:hover):not(:focus-within) .prow:first-child :is(.pthumb,.pdesc),.prow:hover :is(.pthumb,.pdesc),.prow:focus-visible :is(.pthumb,.pdesc){display:block}
-.plist:not(:hover):not(:focus-within) .prow:first-child .pcats,.prow:hover .pcats,.prow:focus-visible .pcats{display:flex}
-.plist:not(:hover):not(:focus-within) .prow:first-child .parrow,.prow:hover .parrow,.prow:focus-visible .parrow{background:#7FA6FF;color:#0E1525;transform:rotate(45deg)}
+.parrow{grid-column:5;width:46px;height:46px;border-radius:50%;border:1.5px solid #7FA6FF;color:#7FA6FF;display:inline-flex;align-items:center;justify-content:center;justify-self:end;transition:background .25s,color .25s,transform .25s}
+.prow:hover .pcard,.prow:focus-visible .pcard,.plist:not(:has(.prow:hover)):not(:has(.prow:focus-visible)) .prow:first-child .pcard{height:172px;grid-template-columns:64px minmax(0,1.15fr) 220px minmax(0,1fr) 48px;border-color:rgba(127,166,255,.55);box-shadow:0 0 0 1px rgba(127,166,255,.15),0 12px 32px rgba(0,0,0,.25)}
+.prow:focus-visible{outline:none}
+.prow:hover :is(.pthumb),.prow:focus-visible :is(.pthumb),.plist:not(:has(.prow:hover)):not(:has(.prow:focus-visible)) .prow:first-child .pthumb{display:block}
+.prow:hover .pdesc,.prow:focus-visible .pdesc,.plist:not(:has(.prow:hover)):not(:has(.prow:focus-visible)) .prow:first-child .pdesc{display:-webkit-box}
+.prow:hover .pcats,.prow:focus-visible .pcats,.plist:not(:has(.prow:hover)):not(:has(.prow:focus-visible)) .prow:first-child .pcats{display:flex}
+.prow:hover .parrow,.prow:focus-visible .parrow,.plist:not(:has(.prow:hover)):not(:has(.prow:focus-visible)) .prow:first-child .parrow{background:#7FA6FF;color:#0E1525;transform:rotate(45deg)}
 @media (max-width: 860px){
-.prow,.plist:not(:hover):not(:focus-within) .prow:first-child,.prow:hover,.prow:focus-visible{grid-template-columns:96px minmax(0,1fr) 40px!important;gap:10px 14px;padding:12px}
+.pcard,.prow .pcard,.prow:hover .pcard,.plist:not(:has(.prow:hover)):not(:has(.prow:focus-visible)) .prow:first-child .pcard{height:auto;grid-template-columns:96px minmax(0,1fr) 40px!important;gap:10px 14px;padding:12px;box-shadow:none}
 .pnum{grid-column:2;grid-row:1;font-size:12px}
-.pthumb,.plist .prow .pthumb{display:block!important;grid-column:1;grid-row:1/3;width:96px;height:72px}
+.pthumb,.prow .pthumb,.prow:hover .pthumb{display:block!important;grid-column:1;grid-row:1/3;width:96px;height:72px}
 .pthumb>.pz{zoom:.16}
 .ptitle{grid-column:2;grid-row:2}.ptitle h3{font-size:18px}
-.pdesc{display:none!important}
-.pcats,.plist .prow .pcats{display:flex!important;grid-column:1/-1;grid-row:3}
+.pdesc,.prow:hover .pdesc{display:none!important}
+.pcats,.prow .pcats{display:flex!important;grid-column:1/-1;grid-row:3}
 .pcats b{display:none}
 .parrow{grid-column:3;grid-row:1/3;width:38px;height:38px}
 }
@@ -192,7 +194,7 @@ section[id]{scroll-margin-top:64px}
   </div>
 
   <div class="plist">
-    <a class="prow" href="../pl/projekty/rescheduling.html">
+    <a class="prow" href="../pl/projekty/rescheduling.html"><span class="pcard">
       <span class="pnum">[001]</span>
       <div class="ptitle"><h3 class="hd">Przenoszenie terminów w wewnętrznym narzędziu operacyjnym</h3><span class="pdesc">Okna dialogowe, w których pracownicy przenoszą zaplanowane elementy na nowe terminy i widzą wszystkie skutki przed potwierdzeniem — na bazie firmowego design systemu.</span></div>
       <span class="pthumb" aria-hidden="true"><span class="pz"><div aria-hidden="true" data-r="img" style="width: 100%; aspect-ratio: 16 / 10; background: #1A2238; border-radius: 8px; display: flex; align-items: center; justify-content: center; padding: 32px; box-sizing: border-box">
@@ -205,8 +207,8 @@ section[id]{scroll-margin-top:64px}
       </div></span></span>
       <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag nda">Objęte NDA</span><span class="ptag">Narzędzie wewnętrzne</span><span class="ptag">Przepływy</span><span class="ptag">Okna dialogowe</span></span></span>
       <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-    </a>
-    <a class="prow" href="../pl/projekty/ux-research.html">
+    </span></a>
+    <a class="prow" href="../pl/projekty/ux-research.html"><span class="pcard">
       <span class="pnum">[002]</span>
       <div class="ptitle"><h3 class="hd">Od analityki do sali sprzedaży</h3><span class="pdesc">Samodzielnie podłączona analityka w narzędziach wewnętrznych, raport z danych (GA, Clarity, Power BI) oraz wizyty w terenie i wywiady ze sprzedawcami, zamienione w uszeregowaną listę szybkich usprawnień dla zespołu produktowego.</span></div>
       <span class="pthumb" aria-hidden="true"><span class="pz"><div aria-hidden="true" data-r="img" style="width: 100%; aspect-ratio: 16 / 10; background: #1A2238; border-radius: 8px; padding: 32px; box-sizing: border-box; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start">
@@ -216,49 +218,49 @@ section[id]{scroll-margin-top:64px}
       </div></span></span>
       <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag nda">Objęte NDA</span><span class="ptag">Badania UX</span><span class="ptag">Analityka</span><span class="ptag">Wywiady</span></span></span>
       <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-    </a>
-    <a class="prow" href="../pl/projekty/internal-app.html">
+    </span></a>
+    <a class="prow" href="../pl/projekty/internal-app.html"><span class="pcard">
       <span class="pnum">[003]</span>
       <div class="ptitle"><h3 class="hd">Projektowanie aplikacji wewnętrznej od zera</h3><span class="pdesc">Mój tok myślenia przy wewnętrznej aplikacji firmowej, przy której byłam od pierwszego dnia: struktura i user flow wypracowane z Product Ownerem. Finalne ekrany są objęte NDA.</span></div>
       <span class="pthumb" style="background: #1E242C"><img src="../assets/app-concept.jpg" alt="" loading="lazy" style="object-fit: contain; object-position: center"></span>
       <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag nda">Objęte NDA</span><span class="ptag">Narzędzie wewnętrzne</span><span class="ptag">Proces UX</span></span></span>
       <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-    </a>
-    <a class="prow" href="../pl/projekty/blog-rpl.html">
+    </span></a>
+    <a class="prow" href="../pl/projekty/blog-rpl.html"><span class="pcard">
       <span class="pnum">[004]</span>
       <div class="ptitle"><h3 class="hd">Blog r.pl</h3><span class="pdesc">Redesign bloga podróżniczego r.pl, zrobiony z drugim designerem — odświeżony układ oraz nowe funkcje i komponenty.</span></div>
       <span class="pthumb" style="background: #E3E7FB"><img src="../assets/blog-hero.png" alt="" loading="lazy" style="object-fit: cover; object-position: center"></span>
       <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag live"><span style="width: 6px; height: 6px; border-radius: 50%; background: #FFFFFF"></span>Działa na r.pl</span><span class="ptag">Rainbow Tours</span><span class="ptag">Web</span><span class="ptag">Redesign</span></span></span>
       <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-    </a>
-    <a class="prow" href="../pl/projekty/gift-vouchers.html">
+    </span></a>
+    <a class="prow" href="../pl/projekty/gift-vouchers.html"><span class="pcard">
       <span class="pnum">[005]</span>
       <div class="ptitle"><h3 class="hd">Zakup bonu podarunkowego online od początku do końca</h3><span class="pdesc">Personalizacja, płatność, Thank You Page i maile potwierdzające na trzech platformach — z jedną czytelną nazwą produktu wszędzie.</span></div>
       <span class="pthumb" style="background: #E3E7FB"><img src="../assets/vouchers-landing.jpg" alt="" loading="lazy" style="object-fit: cover; object-position: top"></span>
       <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag live"><span style="width: 6px; height: 6px; border-radius: 50%; background: #FFFFFF"></span>Działa na r.pl</span><span class="ptag">Rainbow Tours</span><span class="ptag">Web</span><span class="ptag">Mobile</span><span class="ptag">Aplikacja</span></span></span>
       <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-    </a>
-    <a class="prow" href="../pl/projekty/faq.html">
+    </span></a>
+    <a class="prow" href="../pl/projekty/faq.html"><span class="pcard">
       <span class="pnum">[006]</span>
       <div class="ptitle"><h3 class="hd">FAQ, które odpowiada, zanim ktoś zadzwoni</h3><span class="pdesc">FAQ z wyszukiwarką na pierwszym planie, działające już na r.pl: czytelne kategorie, pasek kategorii przypięty podczas przewijania i pomocny ekran braku wyników.</span></div>
       <span class="pthumb" style="background: #E3E7FB"><img src="../assets/faq-desktop.jpg" alt="" loading="lazy" style="object-fit: cover; object-position: top"></span>
       <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag live"><span style="width: 6px; height: 6px; border-radius: 50%; background: #FFFFFF"></span>Działa na r.pl</span><span class="ptag">Rainbow Tours</span><span class="ptag">Web</span><span class="ptag">Mobile</span></span></span>
       <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-    </a>
-    <a class="prow" href="../pl/projekty/friendly-city.html">
+    </span></a>
+    <a class="prow" href="../pl/projekty/friendly-city.html"><span class="pcard">
       <span class="pnum">[007]</span>
       <div class="ptitle"><h3 class="hd">Friendly City — aplikacja mobilna dla osób niewidomych i słabowidzących</h3><span class="pdesc">Zasady WCAG 3.0 zastosowane w prototypie mobilnym, przetestowanym z osobami słabowidzącymi, zakończone rekomendacjami dla programistów.</span></div>
       <span class="pthumb" style="background: #FFFFFF"><img src="../assets/thesis-screens.png" alt="" loading="lazy" style="object-fit: contain; object-position: center"></span>
       <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag">Praca magisterska</span><span class="ptag">Dostępność</span><span class="ptag">Mobile</span></span></span>
       <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-    </a>
-    <a class="prow" href="../pl/projekty/omdexpo.html">
+    </span></a>
+    <a class="prow" href="../pl/projekty/omdexpo.html"><span class="pcard">
       <span class="pnum">[008]</span>
       <div class="ptitle"><h3 class="hd">Grafiki targowe dla OMDEXPO Polska</h3><span class="pdesc">Druk wielkoformatowy, materiały promocyjne, aplikacja HTML i krótkie animacje dla wystawców takich jak Polska Grupa Zbrojeniowa i Port Polska.</span></div>
       <span class="pthumb" style="background: #E3E7FB"><img src="../assets/omdexpo-port-polska.jpg" alt="" loading="lazy" style="object-fit: cover; object-position: center"></span>
       <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag">OMDEXPO Polska</span><span class="ptag">Projektowanie graficzne</span><span class="ptag">Animacja</span></span></span>
       <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-    </a>
+    </span></a>
   </div>
 </section>
 </div>
