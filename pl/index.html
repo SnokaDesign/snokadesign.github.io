@@ -57,7 +57,7 @@ section[id]{scroll-margin-top:64px}
 .hero-blob .bshape{position:absolute;inset:0;border-radius:58% 42% 52% 48% / 46% 52% 48% 54%;background:linear-gradient(160deg,#7FA6FF 0%,#4A66EE 55%,#2B44D6 100%);overflow:hidden}
 .hero-blob .bring{position:absolute;inset:-18px -22px -10px -14px;border:1.5px solid rgba(127,166,255,.45);border-radius:46% 54% 44% 56% / 55% 45% 55% 45%}
 .hero-blob img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
-.hero-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:0 12px 12px!important}
+.hero-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:0 12px 12px!important}
 .hero-tile{position:relative;display:block;height:128px;border-radius:8px;overflow:hidden;text-decoration:none;color:#FFFFFF}
 .hero-tile img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block;transition:transform .4s}
 .hero-tile:hover img{transform:scale(1.05)}
@@ -65,18 +65,18 @@ section[id]{scroll-margin-top:64px}
 .hero-tile span{position:absolute;left:4px;bottom:4px;padding:4px 8px;border-radius:4px;background:rgba(14,21,37,.72);font-size:12px;font-weight:700}
 .hero-meta{display:grid;grid-template-columns:1.8fr 1fr 1fr;gap:16px}
 .hero-chip{white-space:nowrap}
-.stat-card{background:#161F33;border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:22px 24px;display:flex;flex-direction:column;gap:6px}
+.stat-card{background:#0E1525;border:1px solid rgba(255,255,255,.08);border-radius:8px;padding:22px 24px;display:flex;flex-direction:column;gap:6px}
 @media (max-width: 860px){
 .hero-card{min-height:0}
 .hero-meta{grid-template-columns:1fr 1fr}.hero-chip{white-space:normal;align-items:flex-start!important}.hero-chip>span{flex:0 0 8px;margin-top:6px}.hero-meta>div:first-child{grid-column:1/-1}
-.hero-strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.hero-strip>*{flex:0 0 170px;scroll-snap-align:start;scroll-margin-left:12px}.hero-strip::after{content:"";flex:0 0 8px}.hero-strip .hero-tile{height:150px!important}
+.hero-strip{grid-template-columns:1fr 1fr}
 .hero-blob{position:relative;right:auto;top:auto;width:250px;height:290px;margin:4px auto 0}
 .hero-body{padding-top:28px!important;padding-left:20px!important;padding-right:20px!important}
 #top{padding:4px 12px 0!important}
 .hero-meta{padding:14px!important}.hero-meta>div:last-child{display:none}
 .stat-sec{padding-left:12px!important;padding-right:12px!important}
 .stat-sec{padding-top:36px!important;padding-bottom:36px!important}
-.stat-sec>div{grid-template-columns:1fr 1fr!important}.stat-card{padding:16px!important}.stat-card p.hd{font-size:22px!important}.stat-card p{font-size:13px!important}
+.stat-card{padding:16px!important}.stat-card p.hd{font-size:22px!important}.stat-card p{font-size:13px!important}
 }
 
 @property --ai-a{syntax:"<angle>";initial-value:0deg;inherits:false}
@@ -139,16 +139,10 @@ section[id]{scroll-margin-top:64px}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2 2M12 2l2 2M12 22l-2-2M12 22l2-2"></path></svg><span id="snowlabel">Niech sypnie śniegiem</span></button>
     </div>
   </div>
-  <div class="hero-strip" style="position: relative; padding: 0 16px 16px">
-    <a class="hero-tile" href="#work" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); padding: 14px 16px; height: 128px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between"><b style="font-size: 16px">Wybrane projekty</b><small style="font-size: 12px; line-height: 1.5; opacity: 0.85">8 case studies<br>Badania UX · Web · Mobile · Narzędzia wewnętrzne</small></a>
-    <a class="hero-tile" href="../pl/projekty/blog-rpl.html"><img src="../assets/blog-hero.png" alt="Nagłówek artykułu Blog r.pl" loading="lazy"><span>Blog r.pl</span></a><a class="hero-tile" href="../pl/projekty/gift-vouchers.html"><img src="../assets/vouchers-landing.jpg" alt="Strona zakupu bonu podarunkowego" loading="lazy"><span>Bony podarunkowe</span></a><a class="hero-tile" href="../pl/projekty/faq.html"><img src="../assets/faq-desktop.jpg" alt="Nowa strona FAQ" loading="lazy"><span>FAQ</span></a><a class="hero-tile" href="../pl/projekty/omdexpo.html"><img src="../assets/omdexpo-port-polska.jpg" alt="Stoisko Port Polska" loading="lazy"><span>OMDEXPO</span></a>
-  </div>
+  <div class="hero-strip" style="position: relative"><div class="stat-card"><span aria-hidden="true" style="color: #7FA6FF; font-size: 16px; font-weight: 700">+</span><p class="hd" style="font-size: 30px; font-weight: 900; color: #FFFFFF; line-height: 1.1">3+ lata</p><p style="font-size: 14px; line-height: 1.5; color: #AEB7C9">projektowania produktu in-house w turystycznym e-commerce</p></div><div class="stat-card"><span aria-hidden="true" style="color: #7FA6FF; font-size: 16px; font-weight: 700">+</span><p class="hd" style="font-size: 30px; font-weight: 900; color: #FFFFFF; line-height: 1.1">4 platformy</p><p style="font-size: 14px; line-height: 1.5; color: #AEB7C9">web, mobile web, aplikacja natywna i narzędzia wewnętrzne</p></div><div class="stat-card"><span aria-hidden="true" style="color: #7FA6FF; font-size: 16px; font-weight: 700">+</span><p class="hd" style="font-size: 30px; font-weight: 900; color: #FFFFFF; line-height: 1.1">WCAG</p><p style="font-size: 14px; line-height: 1.5; color: #AEB7C9">badania nad dostępnością na poziomie magisterskim</p></div><div class="stat-card"><span aria-hidden="true" style="color: #7FA6FF; font-size: 16px; font-weight: 700">+</span><p class="hd" style="font-size: 30px; font-weight: 900; color: #FFFFFF; line-height: 1.1">Dane → Design</p><p style="font-size: 14px; line-height: 1.5; color: #AEB7C9">Dane z GA, Microsoft Clarity i Power BI zamieniam w dobrze zaprojektowane produkty</p></div></div>
 </div>
 </section>
 
-<section class="stat-sec" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 8px 32px 56px">
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px"><div class="stat-card"><span aria-hidden="true" style="color: #7FA6FF; font-size: 16px; font-weight: 700">+</span><p class="hd" style="font-size: 30px; font-weight: 900; color: #FFFFFF; line-height: 1.1">3+ lata</p><p style="font-size: 14px; line-height: 1.5; color: #AEB7C9">projektowania produktu in-house w turystycznym e-commerce</p></div><div class="stat-card"><span aria-hidden="true" style="color: #7FA6FF; font-size: 16px; font-weight: 700">+</span><p class="hd" style="font-size: 30px; font-weight: 900; color: #FFFFFF; line-height: 1.1">4 platformy</p><p style="font-size: 14px; line-height: 1.5; color: #AEB7C9">web, mobile web, aplikacja natywna i narzędzia wewnętrzne</p></div><div class="stat-card"><span aria-hidden="true" style="color: #7FA6FF; font-size: 16px; font-weight: 700">+</span><p class="hd" style="font-size: 30px; font-weight: 900; color: #FFFFFF; line-height: 1.1">WCAG</p><p style="font-size: 14px; line-height: 1.5; color: #AEB7C9">badania nad dostępnością na poziomie magisterskim</p></div><div class="stat-card"><span aria-hidden="true" style="color: #7FA6FF; font-size: 16px; font-weight: 700">+</span><p class="hd" style="font-size: 30px; font-weight: 900; color: #FFFFFF; line-height: 1.1">Dane → Design</p><p style="font-size: 14px; line-height: 1.5; color: #AEB7C9">Dane z GA, Microsoft Clarity i Power BI zamieniam w dobrze zaprojektowane produkty</p></div></div>
-</section>
 </div>
 
 <div class="work-wrap">
