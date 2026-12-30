@@ -81,9 +81,9 @@ section[id]{scroll-margin-top:64px}
 }
 
 @property --ai-a{syntax:"<angle>";initial-value:0deg;inherits:false}
-.ai-box{position:relative;border:2px solid transparent!important;background:linear-gradient(#FFFFFF,#FFFFFF) padding-box,conic-gradient(from var(--ai-a),#2B44D6,#3F5AE6,#6A8EF8,#3F5AE6,#2B44D6) border-box!important;animation:ai-spin 4s linear infinite,ai-glow 3s ease-in-out infinite}
+.ai-box{position:relative;border:2px solid transparent!important;background:linear-gradient(#E6EBF2,#E6EBF2) padding-box,conic-gradient(from var(--ai-a),#1A2C9E,#2B44D6,#7FA6FF,#E3ECFF,#7FA6FF,#2B44D6,#1A2C9E) border-box!important;animation:ai-spin 4s linear infinite,ai-glow 3s ease-in-out infinite}
 @keyframes ai-spin{to{--ai-a:360deg}}
-@keyframes ai-glow{0%,100%{box-shadow:0 0 0 rgba(74,102,238,0),0 6px 18px rgba(43,68,214,.12)}50%{box-shadow:0 0 16px rgba(74,102,238,.28),0 6px 18px rgba(43,68,214,.18)}}
+@keyframes ai-glow{0%,100%{box-shadow:0 0 0 rgba(74,102,238,0),0 6px 18px rgba(43,68,214,.12)}50%{box-shadow:0 0 22px rgba(74,102,238,.45),0 6px 18px rgba(43,68,214,.18)}}
 @media (prefers-reduced-motion: reduce){.ai-box{animation:none}}
 
 .work-wrap{background:#0E1525;color:#FFFFFF}
