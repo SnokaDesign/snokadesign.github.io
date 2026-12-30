@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Badania UX: analityka i wywiady w terenie — case study</title>
+<meta name="description" content="Kinga Kudelska — UX/UI Designer. Portfolio: strony, aplikacje mobilne, narzędzia wewnętrzne, badania UX i dostępność.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap">
+<style>
+body{margin:0;background:#F2F4F7}
+a{color:#2B44D6}a:hover{color:#1A2C9E}
+h1,h2,h3,p{margin:0}
+.hd{font-family:Lato,system-ui,sans-serif;font-weight:900}
+.sh{position:absolute;display:block}
+.fl{animation:fl 9s ease-in-out infinite}
+.sp{animation:sp 28s linear infinite}
+@keyframes fl{from{transform:translateY(0)}50%{transform:translateY(-20px)}to{transform:translateY(0)}}
+@keyframes sp{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.totop:hover{transform:translateY(-3px)}
+@media (prefers-reduced-motion: reduce){.fl,.sp{animation:none}}
+@media (max-width: 640px){
+h1{font-size:34px!important;line-height:1.12!important}
+h2{font-size:26px!important;line-height:1.2!important}
+h3.hd{font-size:21px!important}
+p.hd[style*="font-size: 32px"]{font-size:26px!important}
+p[style*="font-size: 20px"],p[style*="font-size: 22px"]{font-size:17px!important}
+p[style*="font-size: 18px"],p[style*="font-size: 17px"]{font-size:16px!important}
+[style*="minmax(440px"],[style*="minmax(0, 340px)"],[style*="minmax(0, 3fr)"]{grid-template-columns:1fr!important}
+[style*="padding: 0 32px"],[style*="32px 32px"],[style*="56px 32px"],[style*="80px 32px"],[style*="88px 32px"],[style*="96px 32px"],[style*="64px 32px"],[style*="48px 32px"],[style*="24px 32px"]{padding-left:20px!important;padding-right:20px!important}
+}
+</style>
+<style>[hidden]{display:none!important}html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}</style>
+</head>
+<body>
+<div style="font-family: Lato, system-ui, sans-serif; color: #0E1525; background: #F2F4F7; width: 100%">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 28px">
+  <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
+  <a href="../../pl/index.html" class="hd" style="font-size: 20px; font-weight: 900; color: #0E1525; text-decoration: none">Snøka<span style="color: #7FA6FF">.</span>design</a>
+  <div role="group" aria-label="Język" style="display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid #C9D0DC; border-radius: 11px; background: #FFFFFF; font-size: 14px; font-weight: 700"><a href="../../projects/ux-research.html" lang="en" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; color: #0E1525; text-decoration: none">EN</a><span aria-current="true" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; background: #0E1525; color: #FFFFFF">PL</span></div>
+  </div>
+</header>
+<div style="position: sticky; top: 0; z-index: 40; background: #F2F4F7; border-top: 1px solid #D5DBE5; border-bottom: 1px solid #D5DBE5">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px">
+  <a href="../../pl/index.html#work" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; color: #0E1525; text-decoration: none; font-weight: 700; font-size: 18px">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>Wszystkie projekty</a>
+  </div>
+</div>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 56px; display: flex; flex-direction: column; gap: 28px">
+  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+    <p style="font-size: 14px; font-weight: 700; color: #2B44D6">Case study · Badania UX</p>
+    <span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #0E1525; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Objęte NDA</span>
+  </div>
+  <h1 class="hd" style="font-size: 60px; line-height: 1.05; font-weight: 900; letter-spacing: -0.02em; max-width: 960px">Od analityki do sali sprzedaży: badanie narzędzia, z którego sprzedawcy korzystają codziennie</h1>
+  <p style="font-size: 20px; line-height: 1.55; color: #3D4759; max-width: 780px">Połączyłam raport z danych z badaniami terenowymi w biurach sprzedaży, żeby sprawdzić, gdzie wewnętrzna platforma sprzedażowa pomaga — a gdzie ludzie po cichu ją obchodzą. Nazwy, liczby i ekrany celowo pominęłam; ta strona pokazuje, jak prowadziłam badania i jakie wnioski przyniosły.</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: #D5DBE5; border-radius: 6px; overflow: hidden; margin-top: 12px">
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Rola</p><p style="font-size: 17px; font-weight: 700">Badaczka UX i projektantka</p></div>
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Użytkownicy</p><p style="font-size: 17px; font-weight: 700">Doświadczeni sprzedawcy turystyczni</p></div>
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Metody</p><p style="font-size: 17px; font-weight: 700">Analityka · Badania kontekstowe · Wywiady</p></div>
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Narzędzia</p><p style="font-size: 17px; font-weight: 700">GA · Clarity · Power BI · FigJam</p></div>
+  </div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 72px; display: flex; flex-direction: column; gap: 12px">
+  <div role="img" aria-label="Poglądowa tablica: puste karteczki pogrupowane w cztery tematyczne zbiory" style="width: 100%; aspect-ratio: 16 / 8; background: #1A2238; border-radius: 14px; padding: 48px; box-sizing: border-box; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; align-items: start">
+    <div style="display: flex; flex-direction: column; gap: 10px"><div style="height: 12px; width: 60%; background: #A9C8FF; border-radius: 3px"></div><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #C9DBFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div></div></div>
+    <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 40px"><div style="height: 12px; width: 50%; background: #A9C8FF; border-radius: 3px"></div><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><div style="aspect-ratio: 1; background: #C9DBFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div></div></div>
+    <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 12px"><div style="height: 12px; width: 70%; background: #A9C8FF; border-radius: 3px"></div><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #7FA6FF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #C9DBFF; border-radius: 4px"></div></div></div>
+    <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 56px"><div style="height: 12px; width: 55%; background: #A9C8FF; border-radius: 3px"></div><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #7FA6FF; border-radius: 4px"></div></div></div>
+  </div>
+  <p style="font-size: 14px; color: #3D4759">Poglądowa tablica syntezy — prawdziwe notatki są poufne.</p>
+</section>
+
+<section style="background: #FFFFFF">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 40px">
+    <h2 class="hd" style="font-size: 36px; font-weight: 900">Jak prowadziłam badania</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px">
+      <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">01 · Raport z danych</p><h3 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">Gdzie ludzie się blokują?</h3><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Google Analytics, nagrania i heatmapy z Microsoft Clarity oraz Power BI pokazały, które komponenty i kroki sprawiają trudność — na desktopie i na telefonie.</p></div>
+      <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">02 · Wizyty w terenie</p><h3 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">Obserwacja prawdziwej pracy</h3><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Odwiedziłam kilka biur sprzedaży i obserwowałam, jak sprzedawcy obsługują prawdziwych klientów na miejscu i przez telefon — dane z pierwszej ręki, a nie z pamięci.</p></div>
+      <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">03 · Wywiady</p><h3 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">Pytanie „dlaczego”</h3><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Między klientami rozmawiałam ze sprzedawcami z wieloletnim stażem o ich nawykach, obejściach i narzędziach, z których korzystają poza systemem.</p></div>
+      <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">04 · Synteza</p><h3 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">Od notatek do priorytetów</h3><p style="font-size: 16px; line-height: 1.6; color: #3D4759">W FigJamie pogrupowałam notatki tematycznie, zaznaczyłam to, co już działa, i uszeregowałam problemy według wpływu na „naprawić najpierw” i „naprawić potem”.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 32px">
+  <div style="display: flex; flex-direction: column; gap: 12px"><h2 class="hd" style="font-size: 36px; font-weight: 900">Czego się dowiedzieliśmy</h2><p style="font-size: 17px; line-height: 1.55; color: #3D4759; max-width: 760px">Celowo uogólnione — wzorce, nie szczegóły produktu.</p></div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
+    <div style="background: #FFFFFF; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+      <span style="align-self: flex-start; padding: 6px 12px; background: #0E1525; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700">Naprawić najpierw</span>
+      <p style="font-size: 16px; line-height: 1.6">Sprzedawcy prowadzą część pracy poza systemem — w papierowych notatkach, prywatnych kalendarzach i arkuszach.</p>
+      <p style="font-size: 16px; line-height: 1.6">Niektóre codzienne zmiany zmuszają ich do zaczynania procesu od nowa.</p>
+      <p style="font-size: 16px; line-height: 1.6">Ważne informacje w dokumentach dla klientów trudno znaleźć, więc klienci wracają z pytaniami.</p>
+    </div>
+    <div style="background: #FFFFFF; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+      <span style="align-self: flex-start; padding: 6px 12px; background: #E3E7FB; color: #1A2C9E; border-radius: 6px; font-size: 13px; font-weight: 700">Naprawić potem</span>
+      <p style="font-size: 16px; line-height: 1.6">Niskie zaufanie do niektórych narzędzi — sprzedawcy sprawdzają wyniki gdzie indziej.</p>
+      <p style="font-size: 16px; line-height: 1.6">Filtry i wyszukiwarka działają inaczej, niż ludzie się spodziewają.</p>
+      <p style="font-size: 16px; line-height: 1.6">Niektóre kroki wciąż wymagają wizyty w biurze, choć mogłyby odbywać się online.</p>
+    </div>
+    <div style="background: #FFFFFF; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+      <span style="align-self: flex-start; padding: 6px 12px; background: #EAF2FF; color: #1E4A8C; border-radius: 6px; font-size: 13px; font-weight: 700">Działa dobrze</span>
+      <p style="font-size: 16px; line-height: 1.6">System jest oceniany jako intuicyjny.</p>
+      <p style="font-size: 16px; line-height: 1.6">Rozbudowane informacje o produkcie pomagają sprzedawcom przedstawiać oferty klientom.</p>
+      <p style="font-size: 16px; line-height: 1.6">Wysyłka dokumentów i płatności online jest używana i doceniana.</p>
+    </div>
+  </div>
+  <div style="padding: 32px; background: #0E1525; color: #FFFFFF; border-radius: 14px; display: flex; flex-direction: column; gap: 10px">
+    <p style="font-size: 13px; font-weight: 700; color: #A9C8FF">EFEKT</p>
+    <p style="font-size: 22px; line-height: 1.5; max-width: 900px">Narzędzie nie obejmuje jeszcze całego procesu pracy sprzedawców — luki łatają sami. Raport dał zespołowi produktowemu uszeregowaną listę szybkich usprawnień: automatyczne przypomnienia, historię klienta w jednym miejscu i prostsze dokumenty.</p>
+  </div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 80px">
+  <div style="padding: 32px; background: #FFFFFF; border-radius: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px">
+    <div style="display: flex; flex-direction: column; gap: 8px; max-width: 680px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Chcesz wiedzieć więcej?</p><p style="font-size: 20px; line-height: 1.5">Pełny raport jest poufny, ale chętnie opowiem o moim procesie badawczym na rozmowie.</p></div>
+    <a href="mailto:snoka.design@gmail.com" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; background: #2B44D6; color: #FFFFFF; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 16px">Napisz do mnie</a>
+  </div>
+</section>
+<section style="position: relative; overflow: hidden; background: #0E1525">
+  <div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none">
+    <span class="sh fl" style="width: 220px; height: 220px; right: -60px; top: -90px; background: #2B44D6; border-radius: 50%"></span>
+    <span class="sh sp" style="width: 64px; height: 64px; right: 30%; bottom: -20px; background: #C9DBFF; border-radius: 12px"></span>
+    <span class="sh fl" style="width: 40px; height: 40px; left: 45%; top: 24px; border: 2px solid #A9D6F5; border-radius: 50%"></span>
+  </div>
+  <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 64px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px">
+    <div style="display: flex; flex-direction: column; gap: 8px"><p style="font-size: 14px; color: #9AA4B8">Następny projekt</p><p class="hd" style="font-size: 32px; font-weight: 900; color: #FFFFFF">Projektowanie aplikacji wewnętrznej od zera</p></div>
+    <a href="../../pl/projekty/internal-app.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; background: #FFFFFF; color: #0E1525; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 16px">Zobacz następne case study →</a>
+  </div>
+</section>
+
+<div id="totop-wrap" hidden>
+  <button type="button" class="totop" aria-label="Wróć na górę" id="totop" style="position: fixed; right: 24px; bottom: 24px; z-index: 50; width: 56px; height: 56px; border: none; border-radius: 50%; background: #2B44D6; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 10px 24px rgba(14,21,37,0.25); transition: transform 0.15s">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+  </button>
+</div>
+</div>
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var totop = document.getElementById('totop-wrap');
+  function onScroll() { var y = window.scrollY || document.documentElement.scrollTop || 0; if (totop) totop.hidden = y <= 500; }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  var tt = document.getElementById('totop');
+  if (tt) tt.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog r.pl — case study</title>
+<meta name="description" content="Kinga Kudelska — UX/UI Designer. Portfolio: strony, aplikacje mobilne, narzędzia wewnętrzne, badania UX i dostępność.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap">
+<style>
+body{margin:0;background:#F2F4F7}
+a{color:#2B44D6}a:hover{color:#1A2C9E}
+h1,h2,h3,p{margin:0}
+.hd{font-family:Lato,system-ui,sans-serif;font-weight:900}
+.sh{position:absolute;display:block}
+.fl{animation:fl 9s ease-in-out infinite}
+.sp{animation:sp 28s linear infinite}
+@keyframes fl{from{transform:translateY(0)}50%{transform:translateY(-20px)}to{transform:translateY(0)}}
+@keyframes sp{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.totop:hover{transform:translateY(-3px)}
+@media (prefers-reduced-motion: reduce){.fl,.sp{animation:none}}
+@media (max-width: 640px){
+h1{font-size:34px!important;line-height:1.12!important}
+h2{font-size:26px!important;line-height:1.2!important}
+h3.hd{font-size:21px!important}
+p.hd[style*="font-size: 32px"]{font-size:26px!important}
+p[style*="font-size: 20px"],p[style*="font-size: 22px"]{font-size:17px!important}
+p[style*="font-size: 18px"],p[style*="font-size: 17px"]{font-size:16px!important}
+[style*="minmax(440px"],[style*="minmax(0, 340px)"],[style*="minmax(0, 3fr)"]{grid-template-columns:1fr!important}
+[style*="padding: 0 32px"],[style*="32px 32px"],[style*="56px 32px"],[style*="80px 32px"],[style*="88px 32px"],[style*="96px 32px"],[style*="64px 32px"],[style*="48px 32px"],[style*="24px 32px"]{padding-left:20px!important;padding-right:20px!important}
+}
+</style>
+<style>[hidden]{display:none!important}html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}</style>
+</head>
+<body>
+<div style="font-family: Lato, system-ui, sans-serif; color: #0E1525; background: #F2F4F7; width: 100%">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 28px">
+  <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
+  <a href="../../pl/index.html" class="hd" style="font-size: 20px; font-weight: 900; color: #0E1525; text-decoration: none">Snøka<span style="color: #7FA6FF">.</span>design</a>
+  <div role="group" aria-label="Język" style="display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid #C9D0DC; border-radius: 11px; background: #FFFFFF; font-size: 14px; font-weight: 700"><a href="../../projects/blog-rpl.html" lang="en" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; color: #0E1525; text-decoration: none">EN</a><span aria-current="true" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; background: #0E1525; color: #FFFFFF">PL</span></div>
+  </div>
+</header>
+<div style="position: sticky; top: 0; z-index: 40; background: #F2F4F7; border-top: 1px solid #D5DBE5; border-bottom: 1px solid #D5DBE5">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px">
+  <a href="../../pl/index.html#work" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; color: #0E1525; text-decoration: none; font-weight: 700; font-size: 18px">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>Wszystkie projekty</a>
+  </div>
+</div>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 56px; display: flex; flex-direction: column; gap: 28px">
+  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><p style="font-size: 14px; font-weight: 700; color: #2B44D6">Case study · Rainbow Tours · Web</p><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #2B44D6; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FFFFFF"></span>Działa na r.pl</span></div>
+  <h1 class="hd" style="font-size: 60px; line-height: 1.05; font-weight: 900; letter-spacing: -0.02em; max-width: 900px">Blog r.pl</h1>
+  <p style="font-size: 20px; line-height: 1.55; color: #3D4759; max-width: 760px">Redesign bloga podróżniczego <a href="https://www.r.pl">r.pl</a>, serwisu rezerwacyjnego Rainbow Tours. Razem z drugim designerem odświeżyłam blog i dodałam nowe funkcje oraz komponenty.</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: #D5DBE5; border-radius: 6px; overflow: hidden; margin-top: 12px">
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Rola</p><p style="font-size: 17px; font-weight: 700">UX/UI Designer</p></div>
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Zespół</p><p style="font-size: 17px; font-weight: 700">2 designerów</p></div>
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Firma</p><p style="font-size: 17px; font-weight: 700">Rainbow Tours S.A.</p></div>
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Zakres</p><p style="font-size: 17px; font-weight: 700">Redesign · Nowe funkcje · Komponenty</p></div>
+  </div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 72px">
+    <img src="../../assets/blog-hero.png" alt="Nagłówek artykułu na blogu r.pl: zdjęcie Kilimandżaro podzielone na trzy panele" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 16px; background: #E3E7FB">
+</section>
+
+<section style="background: #FFFFFF">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px">
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">01 · Redesign</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Nowe oblicze bloga</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Przebudowaliśmy strony bloga tak, żeby relacje z podróży łatwiej się przeglądało i czytało.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">02 · Nowe funkcje</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Więcej niż nowa skórka</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Poza odświeżeniem wyglądu projekt dodał do bloga nowe funkcje, np. przegląd słowniczka podróżniczego oraz menu oparte na górnym menu, z wprowadzoną wyszukiwarką.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">03 · Komponenty</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Klocki dla redaktorów</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Zaprojektowaliśmy nowe komponenty, dzięki którym blog może rosnąć ze spójnych elementów wielokrotnego użytku.</p></div>
+  </div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 24px">
+  <h2 class="hd" style="font-size: 36px; font-weight: 900">Wybrane ekrany</h2>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 32px 24px; align-items: start">
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><img src="../../assets/blog-photos.png" alt="Układ artykułu z dużym zdjęciem i dwoma mniejszymi" style="display: block; width: 100%; height: auto; border-radius: 12px; background: #FFFFFF; border: 1px solid #D5DBE5"><figcaption style="font-size: 14px; line-height: 1.5; color: #3D4759">Układ zdjęć w artykułach podróżniczych.</figcaption></figure>
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><img src="../../assets/blog-carousel.png" alt="Karuzela kierunków dla Ameryki Północnej" style="display: block; width: 100%; height: auto; border-radius: 12px; background: #FFFFFF; border: 1px solid #D5DBE5"><figcaption style="font-size: 14px; line-height: 1.5; color: #3D4759">Karuzela kierunków z dużą centralną kartą.</figcaption></figure>
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><img src="../../assets/blog-glossary.png" alt="Strona słowniczka z filtrem A–Z i kartami pojęć" style="display: block; width: 100%; height: auto; border-radius: 12px; background: #FFFFFF; border: 1px solid #D5DBE5"><figcaption style="font-size: 14px; line-height: 1.5; color: #3D4759">Nowy komponent: słowniczek pojęć turystycznych A–Z.</figcaption></figure>
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><img src="../../assets/blog-menu.png" alt="Rozwijane menu bloga z kategoriami i wyszukiwarką" style="display: block; width: 100%; height: auto; border-radius: 12px; background: #FFFFFF; border: 1px solid #D5DBE5"><figcaption style="font-size: 14px; line-height: 1.5; color: #3D4759">Menu bloga z kategoriami i wyszukiwarką.</figcaption></figure>
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 12px"><img src="../../assets/blog-quote.png" alt="Komponent cytatu podróżnika" style="display: block; width: 100%; height: auto; border-radius: 12px; background: #FFFFFF; border: 1px solid #D5DBE5"><figcaption style="font-size: 14px; line-height: 1.5; color: #3D4759">Komponent cytatu podróżnika.</figcaption></figure>
+  </div>
+  <div style="margin-top: 24px; padding: 32px; background: #FFFFFF; border-radius: 14px; display: flex; flex-direction: column; gap: 10px">
+    <p style="font-size: 13px; font-weight: 700; color: #3D4759">Wynik</p>
+    <p style="font-size: 20px; line-height: 1.5">Nowy blog działa na r.pl. Wyniki dodam, gdy pojawią się dane.</p>
+  </div>
+</section>
+
+<section style="position: relative; overflow: hidden; background: #0E1525">
+  <div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none">
+    <span class="sh fl" style="width: 220px; height: 220px; right: -60px; top: -90px; background: #2B44D6; border-radius: 50%"></span>
+    <span class="sh sp" style="width: 64px; height: 64px; right: 30%; bottom: -20px; background: #C9DBFF; border-radius: 12px"></span>
+    <span class="sh fl" style="width: 40px; height: 40px; left: 45%; top: 24px; border: 2px solid #A9D6F5; border-radius: 50%"></span>
+  </div>
+  <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 64px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px">
+    <div style="display: flex; flex-direction: column; gap: 8px"><p style="font-size: 14px; color: #9AA4B8">Następny projekt</p><p class="hd" style="font-size: 32px; font-weight: 900; color: #FFFFFF">Zakup bonów podarunkowych</p></div>
+    <a href="../../pl/projekty/gift-vouchers.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; background: #FFFFFF; color: #0E1525; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 16px">Zobacz następne case study →</a>
+  </div>
+</section>
+
+<div id="totop-wrap" hidden>
+  <button type="button" class="totop" aria-label="Wróć na górę" id="totop" style="position: fixed; right: 24px; bottom: 24px; z-index: 50; width: 56px; height: 56px; border: none; border-radius: 50%; background: #2B44D6; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 10px 24px rgba(14,21,37,0.25); transition: transform 0.15s">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+  </button>
+</div>
+</div>
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var totop = document.getElementById('totop-wrap');
+  function onScroll() { var y = window.scrollY || document.documentElement.scrollTop || 0; if (totop) totop.hidden = y <= 500; }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  var tt = document.getElementById('totop');
+  if (tt) tt.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinga Kudelska — UX/UI Designer</title>
+<meta name="description" content="Kinga Kudelska — UX/UI Designer. Portfolio: web, mobile, internal tools, UX research and accessibility.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap">
+<style>
+body{margin:0;background:#F2F4F7}
+a{color:#2B44D6}a:hover{color:#1A2C9E}
+h1,h2,h3,p{margin:0}
+.hd{font-family:Lato,system-ui,sans-serif;font-weight:900}
+.sh{position:absolute;display:block}
+.fl{animation:fl 9s ease-in-out infinite}
+.fl2{animation:fl 12s ease-in-out -4s infinite}
+.sp{animation:sp 28s linear infinite}
+.dr{animation:dr 16s ease-in-out infinite}
+@keyframes fl{from{transform:translateY(0)}50%{transform:translateY(-28px)}to{transform:translateY(0)}}
+@keyframes sp{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes dr{from{transform:translate(0,0) rotate(0deg)}50%{transform:translate(40px,-24px) rotate(25deg)}to{transform:translate(0,0) rotate(0deg)}}
+.totop:hover{transform:translateY(-3px)}
+@media (prefers-reduced-motion: reduce){.fl,.fl2,.sp,.dr{animation:none}}
+.flk{position:absolute;display:block;border-radius:50%;background:#FFFFFF;animation-timing-function:linear;animation-iteration-count:infinite}
+.snowa{animation-name:snowa}.snowb{animation-name:snowb}.snowc{animation-name:snowc}
+@keyframes snowa{from{transform:translate(0,-1100px)}to{transform:translate(60px,160px)}}
+@keyframes snowb{from{transform:translate(0,-1100px)}to{transform:translate(-50px,160px)}}
+@keyframes snowc{from{transform:translate(-220px,-1100px)}to{transform:translate(280px,160px)}}
+.snowbtn:hover{background:rgba(255,255,255,0.16)}
+@media (prefers-reduced-motion: reduce){.flk{animation:none}}
+@media (max-width: 640px){
+h1{font-size:34px!important;line-height:1.12!important}
+h2{font-size:26px!important;line-height:1.2!important}
+h3.hd{font-size:21px!important}
+p.hd[style*="font-size: 32px"]{font-size:26px!important}
+p[style*="font-size: 20px"],p[style*="font-size: 22px"]{font-size:17px!important}
+p[style*="font-size: 18px"],p[style*="font-size: 17px"]{font-size:16px!important}
+[style*="minmax(440px"],[style*="minmax(0, 340px)"],[style*="minmax(0, 3fr)"]{grid-template-columns:1fr!important}
+[style*="padding: 0 32px"],[style*="32px 32px"],[style*="56px 32px"],[style*="80px 32px"],[style*="88px 32px"],[style*="96px 32px"],[style*="64px 32px"],[style*="48px 32px"],[style*="24px 32px"]{padding-left:20px!important;padding-right:20px!important}
+}
+
+.hdr-nav a{opacity:.85}.hdr-nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+@media (max-width: 760px){
+.hdr{display:grid!important;grid-template-columns:1fr auto;row-gap:10px!important;padding-top:16px!important;padding-bottom:12px!important}
+.hdr-actions{grid-column:2;grid-row:1}
+.hdr .hdr-nav{grid-column:1/-1;grid-row:2;flex-wrap:nowrap!important;overflow-x:auto;gap:22px!important;padding-bottom:4px;border-top:1px solid rgba(255,255,255,.15);padding-top:6px}
+.hdr-cta{display:none!important}
+}
+section[id]{scroll-margin-top:64px}
+.barin > a.hd{justify-self:start}
+@media (max-width: 640px){.barin{grid-template-columns:1fr!important;row-gap:0!important;padding:8px 16px 0!important}.barin .hdr-nav{justify-content:center;gap:18px!important;font-size:14px!important}}
+@media (max-width: 760px){.hdr .hdr-nav{font-size:15px!important}}
+
+.hero-card{min-height:660px}
+.hero-blob{position:absolute;right:64px;top:84px;width:400px;height:470px}
+.hero-blob .bshape{position:absolute;inset:0;border-radius:58% 42% 52% 48% / 46% 52% 48% 54%;background:linear-gradient(160deg,#7FA6FF 0%,#4A66EE 55%,#2B44D6 100%);overflow:hidden}
+.hero-blob .bring{position:absolute;inset:-18px -22px -10px -14px;border:1.5px solid rgba(127,166,255,.45);border-radius:46% 54% 44% 56% / 55% 45% 55% 45%}
+.hero-blob img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.hero-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:0 12px 12px!important}
+.hero-tile{position:relative;display:block;height:128px;border-radius:8px;overflow:hidden;text-decoration:none;color:#FFFFFF}
+.hero-tile img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block;transition:transform .4s}
+.hero-tile:hover img{transform:scale(1.05)}
+.hero-tile:hover,.hero-tile:focus,.hero-tile:active{color:#FFFFFF}
+.hero-tile span{position:absolute;left:4px;bottom:4px;padding:4px 8px;border-radius:4px;background:rgba(14,21,37,.72);font-size:12px;font-weight:700}
+.hero-meta{display:grid;grid-template-columns:1.8fr 1fr 1fr;gap:16px}
+.hero-chip{white-space:nowrap}
+.stat-card{background:#161F33;border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:22px 24px;display:flex;flex-direction:column;gap:6px}
+@media (max-width: 860px){
+.hero-card{min-height:0}
+.hero-meta{grid-template-columns:1fr 1fr}.hero-chip{white-space:normal;align-items:flex-start!important}.hero-chip>span{flex:0 0 8px;margin-top:6px}.hero-meta>div:first-child{grid-column:1/-1}
+.hero-strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.hero-strip>*{flex:0 0 170px;scroll-snap-align:start;scroll-margin-left:12px}.hero-strip::after{content:"";flex:0 0 8px}.hero-strip .hero-tile{height:150px!important}
+.hero-blob{position:relative;right:auto;top:auto;width:250px;height:290px;margin:4px auto 0}
+.hero-body{padding-top:28px!important;padding-left:20px!important;padding-right:20px!important}
+#top{padding:4px 12px 0!important}
+.hero-meta{padding:14px!important}.hero-meta>div:last-child{display:none}
+.stat-sec{padding-left:12px!important;padding-right:12px!important}
+.stat-sec{padding-top:36px!important;padding-bottom:36px!important}
+.stat-sec>div{grid-template-columns:1fr 1fr!important}.stat-card{padding:16px!important}.stat-card p.hd{font-size:22px!important}.stat-card p{font-size:13px!important}
+}
+
+@property --ai-a{syntax:"<angle>";initial-value:0deg;inherits:false}
+.ai-box{position:relative;border:2px solid transparent!important;background:linear-gradient(#FFFFFF,#FFFFFF) padding-box,conic-gradient(from var(--ai-a),#1A2C9E,#2B44D6,#7FA6FF,#E3ECFF,#7FA6FF,#2B44D6,#1A2C9E) border-box!important;animation:ai-spin 4s linear infinite,ai-glow 3s ease-in-out infinite}
+@keyframes ai-spin{to{--ai-a:360deg}}
+@keyframes ai-glow{0%,100%{box-shadow:0 0 0 rgba(74,102,238,0),0 6px 18px rgba(43,68,214,.12)}50%{box-shadow:0 0 22px rgba(74,102,238,.45),0 6px 18px rgba(43,68,214,.18)}}
+@media (prefers-reduced-motion: reduce){.ai-box{animation:none}}
+
+.work-wrap{background:#0E1525;color:#FFFFFF}
+.work-sec h2{color:#FFFFFF}
+.work-sec>div:first-child p{color:#AEB7C9!important}
+.work-sec>div:first-child>div>p:first-child{color:#7FA6FF!important}
+.work-sec article{position:relative;background:#16203A!important;border:1px solid rgba(255,255,255,.08);padding:12px!important;gap:18px!important;transition:border-color .2s,transform .2s}
+.work-sec article:hover{border-color:rgba(127,166,255,.55);transform:translateY(-3px)}
+.work-sec article>img,.work-sec article>[role=img]{transition:filter .3s;border:1px solid rgba(255,255,255,.06);box-sizing:border-box}
+.work-sec article>[role=img]{background:#0E1525!important}
+.work-sec article>img[style*="#1E242C"]{background:#0E1525!important}
+.work-sec article:hover>img{filter:brightness(1.06)}
+.work-sec article>div:last-child{padding:4px 8px 8px!important}
+.work-sec article>div:last-child>span:first-child>span{border:1px solid rgba(255,255,255,.28)}
+.work-sec article h3{color:#FFFFFF}
+.work-sec article p{color:#AEB7C9!important}
+.work-sec article a{color:#A9C8FF}
+.work-sec a:hover,.work-sec a:focus{color:#FFFFFF}
+</style>
+<style>[hidden]{display:none!important}html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}</style>
+</head>
+<body>
+<div style="font-family: Lato, system-ui, sans-serif; color: #0E1525; background: #F2F4F7; width: 100%">
+
+<div style="position: relative; background: #0E1525; color: #FFFFFF">
+<header class="hdr" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+  <a href="#top" class="hd" style="font-size: 20px; font-weight: 900; color: #FFFFFF; text-decoration: none">Snøka<span style="color: #7FA6FF">.</span>design</a>
+  <nav class="hdr-nav" style="display: flex; flex-wrap: wrap; gap: 32px; font-size: 17px; font-weight: 700">
+    <a href="#work" style="display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; color: #FFFFFF; text-decoration: none">Work</a>
+    <a href="#approach" style="display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; color: #FFFFFF; text-decoration: none">How I work</a>
+    <a href="#experience" style="display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; color: #FFFFFF; text-decoration: none">Experience</a>
+    <a href="#contact" style="display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; color: #FFFFFF; text-decoration: none">Contact</a>
+  </nav>
+  <div class="hdr-actions" style="display: flex; align-items: center; gap: 12px"><div role="group" aria-label="Language" style="display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid rgba(255,255,255,0.35); border-radius: 11px; background: rgba(255,255,255,0.08); font-size: 14px; font-weight: 700"><span aria-current="true" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; background: #FFFFFF; color: #0E1525">EN</span><a href="pl/index.html" lang="pl" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; color: #FFFFFF; text-decoration: none">PL</a></div></div>
+</header>
+
+<section id="top" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 8px 32px 0">
+<div class="hero-card" style="position: relative; overflow: hidden; border-radius: 20px; background: #16203A; border: 1px solid rgba(255,255,255,0.08); display: flex; flex-direction: column">
+  <div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none">
+  <div id="flakes"></div>
+  </div>
+  <div class="hero-meta" style="position: relative; padding: 14px 28px 14px 14px; font-size: 13px; line-height: 1.45">
+    <div><span class="hero-chip" style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); border-radius: 6px; font-weight: 700"><span style="width: 8px; height: 8px; border-radius: 50%; background: #A9D6F5"></span>Open to Product Designer, UX/UI Designer and UX Designer roles</span></div>
+    <div><p style="opacity: 0.7">Based in</p><p style="font-weight: 700">Łódź, Poland · remote / hybrid</p></div>
+    <div><p style="opacity: 0.7">Let’s talk</p><a href="mailto:snoka.design@gmail.com" style="color: #FFFFFF; font-weight: 700; text-decoration: none">snoka.design@gmail.com</a></div>
+  </div>
+  <div class="hero-blob"><span class="bring" aria-hidden="true"></span><div class="bshape"><img src="assets/kinga-kudelska.jpg" alt="Kinga Kudelska"></div></div>
+  <div class="hero-body" style="position: relative; flex: 1; padding: 40px 28px 48px; display: flex; flex-direction: column; justify-content: center; gap: 22px; max-width: 700px">
+    <h1 class="hd" style="font-size: 58px; line-height: 1.04; font-weight: 900; letter-spacing: -0.02em">Hi, I’m Kinga. I design websites, apps and internal tools, <span style="color: #A9C8FF">with accessibility in mind.</span></h1>
+    <p style="font-size: 18px; line-height: 1.55; color: #C3CAD8; max-width: 520px">UX/UI Designer at <strong style="color: #FFFFFF">Rainbow Tours</strong>. 3+ years designing web, mobile and internal tools — with a master’s in accessible design.</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 12px">
+      <a href="mailto:snoka.design@gmail.com" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; background: #FFFFFF; color: #0E1525; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 16px">snoka.design@gmail.com</a>
+      <button type="button" class="snowbtn" id="snowbtn" aria-pressed="false" data-on="Let it snow" data-off="Calm the storm" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 22px; background: rgba(255,255,255,0.08); color: #FFFFFF; border: 1.5px dashed rgba(255,255,255,0.5); border-radius: 8px; font-family: inherit; font-weight: 700; font-size: 16px; cursor: pointer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2 2M12 2l2 2M12 22l-2-2M12 22l2-2"></path></svg><span id="snowlabel">Let it snow</span></button>
+    </div>
+  </div>
+  <div class="hero-strip" style="position: relative; padding: 0 16px 16px">
+    <a class="hero-tile" href="#work" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); padding: 14px 16px; height: 128px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between"><b style="font-size: 16px">Selected work</b><small style="font-size: 12px; line-height: 1.5; opacity: 0.85">8 case studies<br>UX research · Web · Mobile · Internal tools</small></a>
+    <a class="hero-tile" href="projects/blog-rpl.html"><img src="assets/blog-hero.png" alt="Blog r.pl article header" loading="lazy"><span>Blog r.pl</span></a><a class="hero-tile" href="projects/gift-vouchers.html"><img src="assets/vouchers-landing.jpg" alt="Gift voucher landing page" loading="lazy"><span>Gift vouchers</span></a><a class="hero-tile" href="projects/faq.html"><img src="assets/faq-desktop.jpg" alt="Redesigned FAQ page" loading="lazy"><span>FAQ</span></a><a class="hero-tile" href="projects/omdexpo.html"><img src="assets/omdexpo-port-polska.jpg" alt="Port Polska stand" loading="lazy"><span>OMDEXPO</span></a>
+  </div>
+</div>
+</section>
+
+<section class="stat-sec" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 8px 32px 56px">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px"><div class="stat-card"><span aria-hidden="true" style="color: #7FA6FF; font-size: 16px; font-weight: 700">+</span><p class="hd" style="font-size: 30px; font-weight: 900; color: #FFFFFF; line-height: 1.1">3+ years</p><p style="font-size: 14px; line-height: 1.5; color: #AEB7C9">in-house product design in travel e-commerce</p></div><div class="stat-card"><span aria-hidden="true" style="color: #7FA6FF; font-size: 16px; font-weight: 700">+</span><p class="hd" style="font-size: 30px; font-weight: 900; color: #FFFFFF; line-height: 1.1">4 platforms</p><p style="font-size: 14px; line-height: 1.5; color: #AEB7C9">web, mobile web, native app and internal tools</p></div><div class="stat-card"><span aria-hidden="true" style="color: #7FA6FF; font-size: 16px; font-weight: 700">+</span><p class="hd" style="font-size: 30px; font-weight: 900; color: #FFFFFF; line-height: 1.1">WCAG</p><p style="font-size: 14px; line-height: 1.5; color: #AEB7C9">accessibility research at master’s level</p></div><div class="stat-card"><span aria-hidden="true" style="color: #7FA6FF; font-size: 16px; font-weight: 700">+</span><p class="hd" style="font-size: 30px; font-weight: 900; color: #FFFFFF; line-height: 1.1">Data → Design</p><p style="font-size: 14px; line-height: 1.5; color: #AEB7C9">Insights from GA, Microsoft Clarity and Power BI turned into well-designed products</p></div></div>
+</section>
+</div>
+
+<div class="work-wrap">
+<section id="work" class="work-sec" style="max-width: 1200px; margin: 0 auto; padding: 32px 32px 96px; display: flex; flex-direction: column; gap: 40px">
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+    <div style="display: flex; flex-direction: column; gap: 12px"><p style="font-size: 14px; font-weight: 700; color: #2B44D6">Selected work</p>
+    <h2 class="hd" style="font-size: 44px; line-height: 1.1; font-weight: 900; max-width: 680px">Projects from work and university.</h2></div>
+    <p style="font-size: 16px; color: #3D4759; max-width: 360px">From internal tools and a travel blog to accessibility research and trade show graphics.</p>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 24px">
+    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
+      <div role="img" aria-label="Illustrative wireframe of a confirmation dialog" style="width: 100%; aspect-ratio: 16 / 10; background: #1A2238; border-radius: 8px; display: flex; align-items: center; justify-content: center; padding: 32px; box-sizing: border-box">
+        <div style="width: 100%; max-width: 360px; background: #FFFFFF; border-radius: 2px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+          <div style="width: 55%; height: 10px; background: #0E1525; border-radius: 3px"></div>
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><div style="height: 56px; background: #F2F4F7; border-radius: 4px"></div><div style="height: 56px; background: #E3E7FB; border: 1.5px solid #2B44D6; border-radius: 4px"></div></div>
+          <div style="height: 20px; background: #EAF2FF; border-radius: 4px"></div>
+          <div style="display: flex; justify-content: flex-end; gap: 8px"><div style="width: 48px; height: 18px; background: #E3E7FB; border-radius: 3px"></div><div style="width: 60px; height: 18px; background: #2B44D6; border-radius: 3px"></div></div>
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
+        <span style="align-self: flex-start; display: inline-flex"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #0E1525; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Under NDA</span></span>
+        <p style="font-size: 13px; font-weight: 700; color: #3D4759">Internal tool · Flows · Dialogs</p>
+        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Rescheduling flow for an internal operations tool</h3>
+        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">Dialogs that let employees move planned items to new dates and see every consequence before they confirm — built on the company design system.</p>
+        <a href="projects/rescheduling.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Read case study →</a>
+      </div>
+    </article>
+    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
+      <div role="img" aria-label="Illustrative research board with grouped sticky notes" style="width: 100%; aspect-ratio: 16 / 10; background: #1A2238; border-radius: 8px; padding: 32px; box-sizing: border-box; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start">
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px"><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #C9DBFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div></div>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding-top: 28px"><div style="aspect-ratio: 1; background: #7FA6FF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div></div>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding-top: 10px"><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #C9DBFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
+        <span style="align-self: flex-start; display: inline-flex"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #0E1525; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Under NDA</span></span>
+        <p style="font-size: 13px; font-weight: 700; color: #3D4759">UX research · Analytics · Interviews</p>
+        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">From analytics to the sales floor</h3>
+        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">A data report (GA, Clarity, Power BI) plus field visits and interviews with sellers, turned into a prioritised list of quick wins for the product team.</p>
+        <a href="projects/ux-research.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Read case study →</a>
+      </div>
+    </article>
+    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
+      <img src="assets/app-concept.jpg" alt="Hand-drawn concept of the app’s user flow" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; object-position: center; background: #1E242C; border-radius: 8px">
+      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
+        <span style="align-self: flex-start; display: inline-flex"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #0E1525; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Under NDA</span></span>
+        <p style="font-size: 13px; font-weight: 700; color: #3D4759">Internal tool · UX process</p>
+        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Designing an internal app from scratch</h3>
+        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">My thinking process on an internal company app I joined from day one: structure and user flows, shaped with the Product Owner. Final screens stay under NDA.</p>
+        <a href="projects/internal-app.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Read case study →</a>
+      </div>
+    </article>
+    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
+      <img src="assets/blog-hero.png" alt="Redesigned Blog r.pl article header with three photo panels" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center; background: #E3E7FB; border-radius: 8px">
+      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
+        <span style="align-self: flex-start; display: inline-flex"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #2B44D6; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FFFFFF"></span>Live on r.pl</span></span>
+        <p style="font-size: 13px; font-weight: 700; color: #3D4759">Rainbow Tours · Web · Redesign</p>
+        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Blog r.pl</h3>
+        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">A redesign of the travel blog of r.pl, done with a fellow designer — a refreshed layout plus new features and components.</p>
+        <a href="projects/blog-rpl.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Read case study →</a>
+      </div>
+    </article>
+    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
+      <img src="assets/vouchers-landing.jpg" alt="Gift voucher landing page" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 8px; background: #E3E7FB">
+      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
+        <span style="align-self: flex-start; display: inline-flex"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #2B44D6; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FFFFFF"></span>Live on r.pl</span></span>
+        <p style="font-size: 13px; font-weight: 700; color: #3D4759">Rainbow Tours · Web · Mobile · App</p>
+        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Buying a gift voucher online, end to end</h3>
+        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">Personalisation, payment, Thank You Page and confirmation emails across three platforms — with one clear product name everywhere.</p>
+        <a href="projects/gift-vouchers.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Read case study →</a>
+      </div>
+    </article>
+    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
+      <img src="assets/faq-desktop.jpg" alt="Redesigned FAQ page" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 8px; background: #E3E7FB">
+      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
+        <span style="align-self: flex-start; display: inline-flex"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #2B44D6; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FFFFFF"></span>Live on r.pl</span></span>
+        <p style="font-size: 13px; font-weight: 700; color: #3D4759">Rainbow Tours · Web · Mobile</p>
+        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">An FAQ that answers before people call</h3>
+        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">A search-first FAQ, now live on r.pl: clear categories, a category bar that stays pinned as you scroll, and a helpful “no results” state.</p>
+        <a href="projects/faq.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Read case study →</a>
+      </div>
+    </article>
+    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
+      <img src="assets/thesis-screens.png" alt="Friendly City app screens: loading screen, menu and glossary" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; object-position: center; background: #FFFFFF; border-radius: 8px">
+      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
+        <p style="font-size: 13px; font-weight: 700; color: #3D4759">MSc thesis · Accessibility · Mobile</p>
+        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Friendly City — a mobile app for blind and visually impaired users</h3>
+        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">Applying WCAG 3.0 to a mobile prototype, tested with visually impaired people, ending in recommendations developers can implement.</p>
+        <a href="projects/friendly-city.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Read case study →</a>
+      </div>
+    </article>
+    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
+      <img src="assets/omdexpo-port-polska.jpg" alt="Port Polska trade show stand with visitors" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center; background: #E3E7FB; border-radius: 8px">
+      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
+        <p style="font-size: 13px; font-weight: 700; color: #3D4759">OMDEXPO Polska · Graphic design · Motion</p>
+        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Trade show graphics for OMDEXPO Polska</h3>
+        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">Large-format print, promotional materials, an HTML application and short animations for exhibitors such as Polska Grupa Zbrojeniowa and Port Polska.</p>
+        <a href="projects/omdexpo.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Read case study →</a>
+      </div>
+    </article>
+  </div>
+</section>
+</div>
+<section id="approach" style="background: #FFFFFF">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 40px">
+    <div style="display: flex; flex-direction: column; gap: 12px"><p style="font-size: 14px; font-weight: 700; color: #2B44D6">How I work</p>
+    <h2 class="hd" style="font-size: 44px; line-height: 1.1; font-weight: 900; max-width: 760px">From messy problem to shipped screen — and back to the data.</h2>
+    <p style="font-size: 17px; line-height: 1.55; color: #3D4759; font-style: italic; max-width: 680px">“I learn quickly and I’m open to new experiences. I’m fascinated by working with people with special needs.”</p></div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px">
+      <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 2px solid #0E1525"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">01</p><h3 class="hd" style="font-size: 22px; font-weight: 900">Understand</h3><p style="font-size: 15px; line-height: 1.55; color: #3D4759">User research, analytics and session recordings to find where people actually struggle.</p></div>
+      <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 2px solid #0E1525"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">02</p><h3 class="hd" style="font-size: 22px; font-weight: 900">Map</h3><p style="font-size: 15px; line-height: 1.55; color: #3D4759">Flows, edge cases and business rules agreed with product owners before pixels.</p></div>
+      <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 2px solid #0E1525"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">03</p><h3 class="hd" style="font-size: 22px; font-weight: 900">Design</h3><p style="font-size: 15px; line-height: 1.55; color: #3D4759">Hi-fi in Figma on the design system, built from reusable components.</p></div>
+      <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 2px solid #0E1525"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">04</p><h3 class="hd" style="font-size: 22px; font-weight: 900">Validate &amp; measure</h3><p style="font-size: 15px; line-height: 1.55; color: #3D4759">Review rounds with stakeholders, accessibility checks, and analytics after release.</p></div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; padding: 32px; background: #F2F4F7; border-radius: 20px">
+      <div aria-hidden="true" style="display: grid; grid-template-columns: repeat(3, 44px); gap: 8px; flex: 0 0 auto">
+        <div style="height: 44px; background: #2B44D6; border-radius: 8px"></div><div style="height: 44px; border: 2px solid #2B44D6; border-radius: 8px"></div><div style="height: 44px; background: #C9DBFF; border-radius: 50%"></div>
+        <div style="height: 44px; background: #C9DBFF; border-radius: 8px"></div><div style="height: 44px; background: #0E1525; border-radius: 8px"></div><div style="height: 44px; border: 2px solid #9AA4B8; border-radius: 8px"></div>
+      </div>
+      <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 10px">
+        <p style="font-size: 14px; font-weight: 700; color: #2B44D6">Design systems</p>
+        <h3 class="hd" style="font-size: 26px; line-height: 1.25; font-weight: 900">I design inside the system, not around it</h3>
+        <p style="font-size: 16px; line-height: 1.6; color: #3D4759; max-width: 760px">Day to day I work with two company UI kits — a brand kit for customer-facing web and app, and a Vuetify 3 based kit for internal tools — and I contribute to both. I reuse components and styles so designs stay consistent and quick to build, and add new components when a product needs them, like the new building blocks for the r.pl blog.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; gap: 56px">
+  <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+    <h2 class="hd" style="font-size: 36px; font-weight: 900">Experience</h2>
+    <div style="display: flex; flex-direction: column">
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #D5DBE5"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">May 2023 — now</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">UX/UI Designer · Rainbow Tours S.A.</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Sections of the <a href="https://www.r.pl">r.pl</a> website and mobile app, applications for employees, user research and analytics reports.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #D5DBE5"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Dec 2025 — now</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Graphic Design Specialist · OMDEXPO Polska</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Large-format trade show graphics, promotional materials, an HTML application and short animations. Clients include Polska Grupa Zbrojeniowa and Port Polska.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #D5DBE5"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Sep 2022 — now</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Assistant / Volunteer · Career Office, Lodz University of Technology</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Mentoring website run in a CMS; social media coordinator of the Academic Job Fairs 2023–2027.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #D5DBE5"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Jul — Sep 2022</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Professor’s Assistant (internship) · University of Oslo</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Research on gamification in university courses.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #D5DBE5"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">2021 — 2022</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Visual Designer · Virtual Software House</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">3D objects and testing of VR/AR games.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">2018 — 2022</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">MSc Applied Computer Science (UX &amp; UI) · Lodz University of Technology</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Thesis: applying WCAG 3.0 principles to mobile app prototypes for users with moderate or severe visual impairment. Earlier: BEng in Computer Science (Computer Graphics &amp; Multimedia).</p></div></div>
+    </div>
+    <h3 class="hd" style="font-size: 26px; font-weight: 900; margin: 32px 0 0">Training &amp; certificates</h3>
+    <div style="display: flex; flex-direction: column">
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #D5DBE5"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Sep 2026</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Workshop facilitation</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">2-day training · Iga Mościchowska</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Planning and running workshops — skills I now use in my own UX workshops.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #D5DBE5"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Jul 2024</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Design Thinking workshops for UX</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Webinar · Innovation Consulting, Mateusz Kaliszewski</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Running UX and design workshops with Design Thinking: engaging stakeholders and handling difficult moments in the room.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #D5DBE5"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Nov 2022</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">UX/UI Designer course</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">NobleProg Polska · 48 hours over 8 days</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">A comprehensive UX/UI course, completed as part of a Lodz University of Technology development programme.</p></div></div>
+    </div>
+  </div>
+  <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 24px">
+    <h2 class="hd" style="font-size: 36px; font-weight: 900">Toolbox</h2>
+    <div style="display: flex; flex-direction: column; gap: 8px"><p style="font-size: 14px; font-weight: 700; color: #3D4759">Design</p><p style="font-size: 16px; line-height: 1.6">Figma · Adobe XD · Photoshop · Illustrator · InDesign · Lightroom · After Effects · Canva</p></div>
+    <div style="display: flex; flex-direction: column; gap: 8px"><p style="font-size: 14px; font-weight: 700; color: #3D4759">Research &amp; data</p><p style="font-size: 16px; line-height: 1.6">Google Analytics · Microsoft Clarity · Power BI · WCAG audits</p></div>
+    <div style="display: flex; flex-direction: column; gap: 8px"><p style="font-size: 14px; font-weight: 700; color: #3D4759">Collaboration</p><p style="font-size: 16px; line-height: 1.6">Miro · Asana · ClickUp · Trello · Wix</p></div>
+    <div class="ai-box" style="display: flex; flex-direction: column; gap: 10px; padding: 20px; background: #FFFFFF; border-radius: 12px; border: 1.5px solid #2B44D6"><p style="font-size: 14px; font-weight: 700; color: #2B44D6">AI in my workflow</p><p style="font-size: 18px; font-weight: 700">Claude — advanced, daily use</p><p style="font-size: 15px; line-height: 1.55; color: #3D4759">Research synthesis, analysing data for reports and quick prototypes — so I spend more time on design decisions.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 8px"><p style="font-size: 14px; font-weight: 700; color: #3D4759">Bonus skills</p><p style="font-size: 16px; line-height: 1.6">HTML &amp; CSS · Blender · 3ds Max · Substance Painter</p></div>
+  </div>
+</section>
+
+<section id="contact" style="position: relative; overflow: hidden; background: #0E1525; color: #FFFFFF">
+  <div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none">
+    <span class="sh fl" style="width: 300px; height: 300px; right: -80px; top: -80px; background: #2B44D6; border-radius: 50%; opacity: 0.9"></span>
+    <span class="sh fl2" style="width: 60px; height: 60px; right: 10%; top: 55%; border: 2px solid #A9D6F5; border-radius: 50%"></span>
+  </div>
+  <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 32px">
+    <h2 class="hd" style="font-size: 56px; line-height: 1.05; font-weight: 900; max-width: 820px">Hiring a designer who cares about every user? Let’s talk.</h2>
+    <p style="font-size: 18px; line-height: 1.55; color: #C3CAD8; max-width: 620px">Write to me or connect on LinkedIn — I’m happy to walk you through my work on a call.</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 12px">
+      <a href="mailto:snoka.design@gmail.com" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; background: #FFFFFF; color: #0E1525; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 16px">snoka.design@gmail.com</a>
+      <a href="https://pl.linkedin.com/in/kinga-kudelska-creativ" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border: 1.5px solid #FFFFFF; color: #FFFFFF; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 16px">LinkedIn</a>
+    </div>
+    <svg aria-hidden="true" viewBox="0 0 1200 60" preserveAspectRatio="none" style="display: block; width: 100%; height: 48px; margin-bottom: -33px"><path d="M0 60 C 90 18 180 22 260 40 C 340 58 420 10 520 22 C 620 34 690 52 780 30 C 870 8 960 20 1040 38 C 1110 54 1160 30 1200 26 L 1200 60 Z" fill="#E3EEFF" opacity="0.9"></path></svg>
+    <p style="font-size: 14px; color: #9AA4B8; padding-top: 40px; border-top: 1px solid #2A3345">© 2026 Kinga Kudelska · Snøka Design</p>
+  </div>
+</section>
+
+<div id="stickybar" hidden style="position: fixed; top: 0; left: 0; right: 0; z-index: 45; background: #0E1525; border-bottom: 1px solid rgba(255,255,255,0.12); box-shadow: 0 8px 24px rgba(14,21,37,0.25)">
+<div class="barin" style="max-width: 1200px; margin: 0 auto; padding: 0 32px; display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 24px">
+<a href="#top" class="hd" style="flex: 0 0 auto; font-size: 18px; font-weight: 900; color: #FFFFFF; text-decoration: none">Snøka<span style="color: #7FA6FF">.</span>design</a>
+<nav class="hdr-nav" aria-label="Sections" style="display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 32px; font-size: 17px; font-weight: 700; min-width: 0">
+    <a href="#work" data-sec="work" style="display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; color: #FFFFFF; text-decoration: none; text-underline-offset: 8px; text-decoration-thickness: 2px; text-decoration-color: #7FA6FF">Work</a>
+    <a href="#approach" data-sec="approach" style="display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; color: #FFFFFF; text-decoration: none; text-underline-offset: 8px; text-decoration-thickness: 2px; text-decoration-color: #7FA6FF">How I work</a>
+    <a href="#experience" data-sec="experience" style="display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; color: #FFFFFF; text-decoration: none; text-underline-offset: 8px; text-decoration-thickness: 2px; text-decoration-color: #7FA6FF">Experience</a>
+    <a href="#contact" data-sec="contact" style="display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; color: #FFFFFF; text-decoration: none; text-underline-offset: 8px; text-decoration-thickness: 2px; text-decoration-color: #7FA6FF">Contact</a>
+  </nav>
+</div>
+</div>
+<div id="totop-wrap" hidden>
+  <button type="button" class="totop" aria-label="Back to top" id="totop" style="position: fixed; right: 24px; bottom: 24px; z-index: 50; width: 56px; height: 56px; border: none; border-radius: 50%; background: #2B44D6; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 10px 24px rgba(14,21,37,0.25); transition: transform 0.15s">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+  </button>
+</div>
+</div>
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var totop = document.getElementById('totop-wrap'), bar = document.getElementById('stickybar');
+  var ids = ['work', 'approach', 'experience', 'contact'];
+  function onScroll() {
+    var y = window.scrollY || document.documentElement.scrollTop || 0;
+    if (totop) totop.hidden = y <= 500;
+    if (bar) bar.hidden = y <= 320;
+    var act = '';
+    ids.forEach(function (id) { var el = document.getElementById(id); if (el && el.getBoundingClientRect().top <= 140) act = id; });
+    document.querySelectorAll('#stickybar a[data-sec]').forEach(function (a) {
+      var on = a.getAttribute('data-sec') === act;
+      a.style.textDecoration = on ? 'underline' : 'none';
+      if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  var tt = document.getElementById('totop');
+  if (tt) tt.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
+  var box = document.getElementById('flakes'), btn = document.getElementById('snowbtn'), lab = document.getElementById('snowlabel');
+  function flakes(storm) {
+    if (!box) return; box.innerHTML = '';
+    var seed = 7, rnd = function () { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
+    var n = storm ? 140 : 45;
+    for (var i = 0; i < n; i++) {
+      var s = storm ? 3 + rnd() * 6 : 2 + rnd() * 5, dur = storm ? 2.2 + rnd() * 2.5 : 7 + rnd() * 9;
+      var el = document.createElement('span');
+      el.className = 'flk ' + (storm ? 'snowc' : (i % 2 ? 'snowa' : 'snowb'));
+      el.style.cssText = 'left:' + (rnd() * 104 - 2).toFixed(2) + '%;top:' + (rnd() * 100).toFixed(2) + '%;width:' + s.toFixed(1) + 'px;height:' + s.toFixed(1) + 'px;opacity:' + (0.35 + rnd() * 0.55).toFixed(2) + ';animation-duration:' + dur.toFixed(2) + 's;animation-delay:-' + (rnd() * dur).toFixed(2) + 's';
+      box.appendChild(el);
+    }
+  }
+  var storm = false; flakes(false);
+  if (btn) btn.addEventListener('click', function () {
+    storm = !storm; flakes(storm);
+    btn.setAttribute('aria-pressed', storm ? 'true' : 'false');
+    if (lab) lab.textContent = storm ? btn.getAttribute('data-off') : btn.getAttribute('data-on');
+  });
+})();
+</script>
+</body>
+</html>

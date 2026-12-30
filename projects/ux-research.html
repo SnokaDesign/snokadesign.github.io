@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UX research: analytics and field interviews — case study</title>
+<meta name="description" content="Kinga Kudelska — UX/UI Designer. Portfolio: web, mobile, internal tools, UX research and accessibility.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap">
+<style>
+body{margin:0;background:#F2F4F7}
+a{color:#2B44D6}a:hover{color:#1A2C9E}
+h1,h2,h3,p{margin:0}
+.hd{font-family:Lato,system-ui,sans-serif;font-weight:900}
+.sh{position:absolute;display:block}
+.fl{animation:fl 9s ease-in-out infinite}
+.sp{animation:sp 28s linear infinite}
+@keyframes fl{from{transform:translateY(0)}50%{transform:translateY(-20px)}to{transform:translateY(0)}}
+@keyframes sp{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.totop:hover{transform:translateY(-3px)}
+@media (prefers-reduced-motion: reduce){.fl,.sp{animation:none}}
+@media (max-width: 640px){
+h1{font-size:34px!important;line-height:1.12!important}
+h2{font-size:26px!important;line-height:1.2!important}
+h3.hd{font-size:21px!important}
+p.hd[style*="font-size: 32px"]{font-size:26px!important}
+p[style*="font-size: 20px"],p[style*="font-size: 22px"]{font-size:17px!important}
+p[style*="font-size: 18px"],p[style*="font-size: 17px"]{font-size:16px!important}
+[style*="minmax(440px"],[style*="minmax(0, 340px)"],[style*="minmax(0, 3fr)"]{grid-template-columns:1fr!important}
+[style*="padding: 0 32px"],[style*="32px 32px"],[style*="56px 32px"],[style*="80px 32px"],[style*="88px 32px"],[style*="96px 32px"],[style*="64px 32px"],[style*="48px 32px"],[style*="24px 32px"]{padding-left:20px!important;padding-right:20px!important}
+}
+</style>
+<style>[hidden]{display:none!important}html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}</style>
+</head>
+<body>
+<div style="font-family: Lato, system-ui, sans-serif; color: #0E1525; background: #F2F4F7; width: 100%">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 28px">
+  <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
+  <a href="../index.html" class="hd" style="font-size: 20px; font-weight: 900; color: #0E1525; text-decoration: none">Snøka<span style="color: #7FA6FF">.</span>design</a>
+  <div role="group" aria-label="Language" style="display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid #C9D0DC; border-radius: 11px; background: #FFFFFF; font-size: 14px; font-weight: 700"><span aria-current="true" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; background: #0E1525; color: #FFFFFF">EN</span><a href="../pl/projekty/ux-research.html" lang="pl" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; color: #0E1525; text-decoration: none">PL</a></div>
+  </div>
+</header>
+<div style="position: sticky; top: 0; z-index: 40; background: #F2F4F7; border-top: 1px solid #D5DBE5; border-bottom: 1px solid #D5DBE5">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px">
+  <a href="../index.html#work" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; color: #0E1525; text-decoration: none; font-weight: 700; font-size: 18px">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>All work</a>
+  </div>
+</div>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 56px; display: flex; flex-direction: column; gap: 28px">
+  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+    <p style="font-size: 14px; font-weight: 700; color: #2B44D6">Case study · UX research</p>
+    <span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #0E1525; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Under NDA</span>
+  </div>
+  <h1 class="hd" style="font-size: 60px; line-height: 1.05; font-weight: 900; letter-spacing: -0.02em; max-width: 960px">From analytics to the sales floor: researching a tool sellers use every day</h1>
+  <p style="font-size: 20px; line-height: 1.55; color: #3D4759; max-width: 780px">I combined a data report with field research in sales offices to find out where an internal sales platform helps — and where people quietly work around it. Names, numbers and screens are left out on purpose; this page shows how I ran the research and what kind of insight it produced.</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: #D5DBE5; border-radius: 6px; overflow: hidden; margin-top: 12px">
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Role</p><p style="font-size: 17px; font-weight: 700">UX researcher &amp; designer</p></div>
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Users</p><p style="font-size: 17px; font-weight: 700">Experienced travel sellers</p></div>
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Methods</p><p style="font-size: 17px; font-weight: 700">Analytics · Contextual inquiry · Interviews</p></div>
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Tools</p><p style="font-size: 17px; font-weight: 700">GA · Clarity · Power BI · FigJam</p></div>
+  </div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 72px; display: flex; flex-direction: column; gap: 12px">
+  <div role="img" aria-label="Illustrative affinity board: blank sticky notes grouped into four themed clusters" style="width: 100%; aspect-ratio: 16 / 8; background: #1A2238; border-radius: 14px; padding: 48px; box-sizing: border-box; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; align-items: start">
+    <div style="display: flex; flex-direction: column; gap: 10px"><div style="height: 12px; width: 60%; background: #A9C8FF; border-radius: 3px"></div><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #C9DBFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div></div></div>
+    <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 40px"><div style="height: 12px; width: 50%; background: #A9C8FF; border-radius: 3px"></div><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><div style="aspect-ratio: 1; background: #C9DBFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div></div></div>
+    <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 12px"><div style="height: 12px; width: 70%; background: #A9C8FF; border-radius: 3px"></div><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #7FA6FF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #C9DBFF; border-radius: 4px"></div></div></div>
+    <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 56px"><div style="height: 12px; width: 55%; background: #A9C8FF; border-radius: 3px"></div><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 4px"></div><div style="aspect-ratio: 1; background: #7FA6FF; border-radius: 4px"></div></div></div>
+  </div>
+  <p style="font-size: 14px; color: #3D4759">Illustrative synthesis board — real notes are confidential.</p>
+</section>
+
+<section style="background: #FFFFFF">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 40px">
+    <h2 class="hd" style="font-size: 36px; font-weight: 900">How I ran it</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px">
+      <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">01 · Data report</p><h3 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">Where do people get stuck?</h3><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Google Analytics, Microsoft Clarity recordings and heatmaps, and Power BI showed which components and steps cause friction — on desktop and mobile.</p></div>
+      <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">02 · Field visits</p><h3 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">Watching real work</h3><p style="font-size: 16px; line-height: 1.6; color: #3D4759">I visited several sales offices and observed sellers serving real customers in person and by phone — first-hand data, not memories of it.</p></div>
+      <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">03 · Interviews</p><h3 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">Asking why</h3><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Between customers I interviewed sellers with many years in the industry about their habits, workarounds and the tools they rely on outside the system.</p></div>
+      <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">04 · Synthesis</p><h3 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">From notes to priorities</h3><p style="font-size: 16px; line-height: 1.6; color: #3D4759">In FigJam I clustered the notes by theme, marked what already works, and ranked problems by impact into “fix first” and “fix next”.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 32px">
+  <div style="display: flex; flex-direction: column; gap: 12px"><h2 class="hd" style="font-size: 36px; font-weight: 900">What we learned</h2><p style="font-size: 17px; line-height: 1.55; color: #3D4759; max-width: 760px">Generalised on purpose — the patterns, not the product details.</p></div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
+    <div style="background: #FFFFFF; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+      <span style="align-self: flex-start; padding: 6px 12px; background: #0E1525; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700">Fix first</span>
+      <p style="font-size: 16px; line-height: 1.6">Sellers keep parts of their work outside the system — paper notes, personal calendars, spreadsheets.</p>
+      <p style="font-size: 16px; line-height: 1.6">Some everyday changes force them to start a process over from scratch.</p>
+      <p style="font-size: 16px; line-height: 1.6">Key information in customer documents is hard to find, so customers come back with questions.</p>
+    </div>
+    <div style="background: #FFFFFF; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+      <span style="align-self: flex-start; padding: 6px 12px; background: #E3E7FB; color: #1A2C9E; border-radius: 6px; font-size: 13px; font-weight: 700">Fix next</span>
+      <p style="font-size: 16px; line-height: 1.6">Low trust in some tools — sellers double-check results elsewhere.</p>
+      <p style="font-size: 16px; line-height: 1.6">Filters and search behave in ways people don’t expect.</p>
+      <p style="font-size: 16px; line-height: 1.6">Some steps still require a visit to the office that could happen online.</p>
+    </div>
+    <div style="background: #FFFFFF; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+      <span style="align-self: flex-start; padding: 6px 12px; background: #EAF2FF; color: #1E4A8C; border-radius: 6px; font-size: 13px; font-weight: 700">Works well</span>
+      <p style="font-size: 16px; line-height: 1.6">The system is seen as intuitive.</p>
+      <p style="font-size: 16px; line-height: 1.6">Rich product details help sellers present offers to customers.</p>
+      <p style="font-size: 16px; line-height: 1.6">Sending documents and payments online is used and appreciated.</p>
+    </div>
+  </div>
+  <div style="padding: 32px; background: #0E1525; color: #FFFFFF; border-radius: 14px; display: flex; flex-direction: column; gap: 10px">
+    <p style="font-size: 13px; font-weight: 700; color: #A9C8FF">OUTCOME</p>
+    <p style="font-size: 22px; line-height: 1.5; max-width: 900px">The tool doesn’t yet cover the sellers’ whole workflow — they patch the gaps themselves. The report gave the product team a prioritised list of quick wins: automatic reminders, customer history in one place, and simpler documents.</p>
+  </div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 80px">
+  <div style="padding: 32px; background: #FFFFFF; border-radius: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px">
+    <div style="display: flex; flex-direction: column; gap: 8px; max-width: 680px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Want to know more?</p><p style="font-size: 20px; line-height: 1.5">The full report is confidential, but I’m happy to walk through my research process in an interview.</p></div>
+    <a href="mailto:snoka.design@gmail.com" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; background: #2B44D6; color: #FFFFFF; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 16px">Get in touch</a>
+  </div>
+</section>
+<section style="position: relative; overflow: hidden; background: #0E1525">
+  <div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none">
+    <span class="sh fl" style="width: 220px; height: 220px; right: -60px; top: -90px; background: #2B44D6; border-radius: 50%"></span>
+    <span class="sh sp" style="width: 64px; height: 64px; right: 30%; bottom: -20px; background: #C9DBFF; border-radius: 12px"></span>
+    <span class="sh fl" style="width: 40px; height: 40px; left: 45%; top: 24px; border: 2px solid #A9D6F5; border-radius: 50%"></span>
+  </div>
+  <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 64px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px">
+    <div style="display: flex; flex-direction: column; gap: 8px"><p style="font-size: 14px; color: #9AA4B8">Next project</p><p class="hd" style="font-size: 32px; font-weight: 900; color: #FFFFFF">Designing an internal app from scratch</p></div>
+    <a href="../projects/internal-app.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; background: #FFFFFF; color: #0E1525; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 16px">See next case study →</a>
+  </div>
+</section>
+
+<div id="totop-wrap" hidden>
+  <button type="button" class="totop" aria-label="Back to top" id="totop" style="position: fixed; right: 24px; bottom: 24px; z-index: 50; width: 56px; height: 56px; border: none; border-radius: 50%; background: #2B44D6; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 10px 24px rgba(14,21,37,0.25); transition: transform 0.15s">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+  </button>
+</div>
+</div>
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var totop = document.getElementById('totop-wrap');
+  function onScroll() { var y = window.scrollY || document.documentElement.scrollTop || 0; if (totop) totop.hidden = y <= 500; }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  var tt = document.getElementById('totop');
+  if (tt) tt.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
+})();
+</script>
+</body>
+</html>

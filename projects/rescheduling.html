@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rescheduling flow for an internal tool — case study</title>
+<meta name="description" content="Kinga Kudelska — UX/UI Designer. Portfolio: web, mobile, internal tools, UX research and accessibility.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap">
+<style>
+body{margin:0;background:#F2F4F7}
+a{color:#2B44D6}a:hover{color:#1A2C9E}
+h1,h2,h3,p{margin:0}
+.hd{font-family:Lato,system-ui,sans-serif;font-weight:900}
+.sh{position:absolute;display:block}
+.fl{animation:fl 9s ease-in-out infinite}
+.sp{animation:sp 28s linear infinite}
+@keyframes fl{from{transform:translateY(0)}50%{transform:translateY(-20px)}to{transform:translateY(0)}}
+@keyframes sp{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.totop:hover{transform:translateY(-3px)}
+@media (prefers-reduced-motion: reduce){.fl,.sp{animation:none}}
+@media (max-width: 640px){
+h1{font-size:34px!important;line-height:1.12!important}
+h2{font-size:26px!important;line-height:1.2!important}
+h3.hd{font-size:21px!important}
+p.hd[style*="font-size: 32px"]{font-size:26px!important}
+p[style*="font-size: 20px"],p[style*="font-size: 22px"]{font-size:17px!important}
+p[style*="font-size: 18px"],p[style*="font-size: 17px"]{font-size:16px!important}
+[style*="minmax(440px"],[style*="minmax(0, 340px)"],[style*="minmax(0, 3fr)"]{grid-template-columns:1fr!important}
+[style*="padding: 0 32px"],[style*="32px 32px"],[style*="56px 32px"],[style*="80px 32px"],[style*="88px 32px"],[style*="96px 32px"],[style*="64px 32px"],[style*="48px 32px"],[style*="24px 32px"]{padding-left:20px!important;padding-right:20px!important}
+}
+</style>
+<style>[hidden]{display:none!important}html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}</style>
+</head>
+<body>
+<div style="font-family: Lato, system-ui, sans-serif; color: #0E1525; background: #F2F4F7; width: 100%">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 28px">
+  <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
+  <a href="../index.html" class="hd" style="font-size: 20px; font-weight: 900; color: #0E1525; text-decoration: none">Snøka<span style="color: #7FA6FF">.</span>design</a>
+  <div role="group" aria-label="Language" style="display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid #C9D0DC; border-radius: 11px; background: #FFFFFF; font-size: 14px; font-weight: 700"><span aria-current="true" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; background: #0E1525; color: #FFFFFF">EN</span><a href="../pl/projekty/rescheduling.html" lang="pl" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; color: #0E1525; text-decoration: none">PL</a></div>
+  </div>
+</header>
+<div style="position: sticky; top: 0; z-index: 40; background: #F2F4F7; border-top: 1px solid #D5DBE5; border-bottom: 1px solid #D5DBE5">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px">
+  <a href="../index.html#work" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; color: #0E1525; text-decoration: none; font-weight: 700; font-size: 18px">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>All work</a>
+  </div>
+</div>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 56px; display: flex; flex-direction: column; gap: 28px">
+  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+    <p style="font-size: 14px; font-weight: 700; color: #2B44D6">Case study · Internal tool</p>
+    <span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #0E1525; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Under NDA</span>
+  </div>
+  <h1 class="hd" style="font-size: 60px; line-height: 1.05; font-weight: 900; letter-spacing: -0.02em; max-width: 900px">Rescheduling flow for an internal operations tool</h1>
+  <p style="font-size: 20px; line-height: 1.55; color: #3D4759; max-width: 760px">A tool employees use to move planned items to new dates. The product is confidential, so this case study shows my process and design decisions — not the real screens, names or data.</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: #D5DBE5; border-radius: 6px; overflow: hidden; margin-top: 12px">
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Role</p><p style="font-size: 17px; font-weight: 700">UX/UI Designer</p></div>
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Users</p><p style="font-size: 17px; font-weight: 700">Internal staff</p></div>
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Scope</p><p style="font-size: 17px; font-weight: 700">Flows · Dialogs · Screens</p></div>
+    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Built with</p><p style="font-size: 17px; font-weight: 700">Company design system (Vuetify 3)</p></div>
+  </div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 72px; display: flex; flex-direction: column; gap: 12px">
+  <div role="img" aria-label="Illustrative wireframe of a confirmation dialog comparing the current and the new plan" style="width: 100%; aspect-ratio: 16 / 8; background: #1A2238; border-radius: 14px; display: flex; align-items: center; justify-content: center; padding: 40px; box-sizing: border-box">
+    <div style="width: 100%; max-width: 720px; background: #FFFFFF; border-radius: 8px; display: flex; flex-direction: column; overflow: hidden">
+      <div style="display: flex; justify-content: space-between; align-items: center; padding: 20px 24px; border-bottom: 1px solid #E3E7EE"><div style="width: 220px; height: 14px; background: #0E1525; border-radius: 4px"></div><div style="width: 16px; height: 16px; border: 2px solid #9AA4B8; border-radius: 4px"></div></div>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding: 24px">
+        <div style="display: flex; flex-direction: column; gap: 10px; padding: 16px; background: #F2F4F7; border-radius: 6px"><p style="font-size: 12px; font-weight: 700; color: #3D4759">CURRENT</p><div style="height: 10px; width: 80%; background: #C9D0DC; border-radius: 3px"></div><div style="height: 10px; width: 60%; background: #C9D0DC; border-radius: 3px"></div><div style="height: 10px; width: 70%; background: #C9D0DC; border-radius: 3px"></div></div>
+        <div style="display: flex; flex-direction: column; gap: 10px; padding: 16px; background: #E3E7FB; border: 1.5px solid #2B44D6; border-radius: 6px"><p style="font-size: 12px; font-weight: 700; color: #2B44D6">NEW</p><div style="height: 10px; width: 80%; background: #9AA8EE; border-radius: 3px"></div><div style="height: 10px; width: 60%; background: #9AA8EE; border-radius: 3px"></div><div style="height: 10px; width: 70%; background: #9AA8EE; border-radius: 3px"></div></div>
+      </div>
+      <div style="margin: 0 24px; padding: 14px 16px; background: #EAF2FF; border-radius: 6px; display: flex; flex-direction: column; gap: 8px"><p style="font-size: 12px; font-weight: 700; color: #1E4A8C">SUMMARY OF CHANGES</p><div style="height: 10px; width: 50%; background: #BFD3F2; border-radius: 3px"></div></div>
+      <div style="display: flex; justify-content: flex-end; gap: 12px; padding: 20px 24px"><div style="padding: 10px 18px; font-size: 13px; font-weight: 700; color: #2B44D6">Cancel</div><div style="padding: 10px 18px; font-size: 13px; font-weight: 700; color: #FFFFFF; background: #2B44D6; border-radius: 4px">Confirm</div></div>
+    </div>
+  </div>
+  <p style="font-size: 14px; color: #3D4759">Illustrative wireframe — not the real interface.</p>
+</section>
+
+<section style="background: #FFFFFF">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px">
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">01 · Understand</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Untangling complex rules</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Moving one item affects several connected parts. I mapped the paths a change can take and the edge cases, together with the business side.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">02 · Make it visible</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Show the impact before confirming</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">I designed dialogs that compare the current and new state and break the change down part by part, so the person sees every consequence before clicking Confirm.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">03 · Build on the system</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Consistent with other internal tools</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">All views use the company’s Vuetify 3 component library, so the tool feels familiar and is quick to build.</p></div>
+  </div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 80px 32px 0; display: flex; flex-direction: column; gap: 32px">
+  <div style="display: flex; flex-direction: column; gap: 12px"><h2 class="hd" style="font-size: 36px; font-weight: 900">The flow, step by step</h2><p style="font-size: 17px; line-height: 1.55; color: #3D4759; max-width: 760px">Four moments of the flow, redrawn as wireframes. Layout and logic are real; every label and value is removed.</p></div>
+  <ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 12px; font-size: 15px; font-weight: 700">
+    <li style="padding: 8px 16px; background: #FFFFFF; border-radius: 8px">1 · Select</li>
+    <li style="padding: 8px 16px; background: #FFFFFF; border-radius: 8px">2 · Pick new date</li>
+    <li style="padding: 8px 16px; background: #FFFFFF; border-radius: 8px">3 · Review impact</li>
+    <li style="padding: 8px 16px; background: #2B44D6; color: #FFFFFF; border-radius: 8px">4 · Confirm &amp; done</li>
+  </ol>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 32px 24px">
+
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+      <div role="img" aria-label="Wireframe: list of planned items with one row selected and a Move button" style="aspect-ratio: 16 / 10; background: #1A2238; border-radius: 14px; padding: 28px; box-sizing: border-box; display: flex">
+        <div style="flex: 1; background: #FFFFFF; border-radius: 6px; display: flex; flex-direction: column; overflow: hidden">
+          <div style="display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; border-bottom: 1px solid #E3E7EE"><div style="width: 120px; height: 10px; background: #0E1525; border-radius: 3px"></div><div style="display: flex; gap: 8px"><div style="width: 90px; height: 24px; border: 1px solid #C9D0DC; border-radius: 4px"></div><div style="width: 56px; height: 24px; background: #2B44D6; border-radius: 4px"></div></div></div>
+          <div style="display: grid; grid-template-columns: 24px repeat(4, minmax(0, 1fr)); gap: 12px; align-items: center; padding: 10px 16px; background: #F2F4F7"><span></span><div style="height: 7px; background: #9AA4B8; border-radius: 2px"></div><div style="height: 7px; background: #9AA4B8; border-radius: 2px"></div><div style="height: 7px; background: #9AA4B8; border-radius: 2px"></div><div style="height: 7px; background: #9AA4B8; border-radius: 2px"></div></div>
+          <div style="display: grid; grid-template-columns: 24px repeat(4, minmax(0, 1fr)); gap: 12px; align-items: center; padding: 11px 16px; border-bottom: 1px solid #EEF1F5"><div style="width: 14px; height: 14px; border: 1.5px solid #9AA4B8; border-radius: 3px"></div><div style="height: 7px; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; width: 70%; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; width: 50%; background: #DCE1EA; border-radius: 2px"></div></div>
+          <div style="display: grid; grid-template-columns: 24px repeat(4, minmax(0, 1fr)); gap: 12px; align-items: center; padding: 11px 16px; background: #E3E7FB; border-bottom: 1px solid #EEF1F5"><div style="width: 14px; height: 14px; background: #2B44D6; border-radius: 3px"></div><div style="height: 7px; background: #9AA8EE; border-radius: 2px"></div><div style="height: 7px; width: 70%; background: #9AA8EE; border-radius: 2px"></div><div style="height: 7px; background: #9AA8EE; border-radius: 2px"></div><div style="height: 7px; width: 50%; background: #9AA8EE; border-radius: 2px"></div></div>
+          <div style="display: grid; grid-template-columns: 24px repeat(4, minmax(0, 1fr)); gap: 12px; align-items: center; padding: 11px 16px; border-bottom: 1px solid #EEF1F5"><div style="width: 14px; height: 14px; border: 1.5px solid #9AA4B8; border-radius: 3px"></div><div style="height: 7px; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; width: 60%; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; width: 40%; background: #DCE1EA; border-radius: 2px"></div></div>
+          <div style="display: grid; grid-template-columns: 24px repeat(4, minmax(0, 1fr)); gap: 12px; align-items: center; padding: 11px 16px"><div style="width: 14px; height: 14px; border: 1.5px solid #9AA4B8; border-radius: 3px"></div><div style="height: 7px; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; width: 80%; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; width: 60%; background: #DCE1EA; border-radius: 2px"></div></div>
+        </div>
+      </div>
+      <figcaption style="font-size: 14px; line-height: 1.5; color: #3D4759"><strong style="color: #0E1525">1 · Select.</strong> The flow starts from the item the person wants to move.</figcaption>
+    </figure>
+
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+      <div role="img" aria-label="Wireframe: dialog with a calendar, the current date marked and a new date selected" style="aspect-ratio: 16 / 10; background: #1A2238; border-radius: 14px; padding: 28px; box-sizing: border-box; display: flex; align-items: center; justify-content: center">
+        <div style="width: 78%; background: #FFFFFF; border-radius: 6px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+          <div style="width: 45%; height: 10px; background: #0E1525; border-radius: 3px"></div>
+          <div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 5px">
+            <div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; border: 1.5px dashed #9AA4B8; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div>
+            <div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div>
+            <div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #2B44D6; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div>
+            <div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #E3EEFF; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #E3EEFF; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div><div style="aspect-ratio: 1.6; background: #F2F4F7; border-radius: 3px"></div>
+          </div>
+          <div style="display: flex; justify-content: flex-end; gap: 8px"><div style="width: 56px; height: 22px; background: #E3E7FB; border-radius: 3px"></div><div style="width: 64px; height: 22px; background: #2B44D6; border-radius: 3px"></div></div>
+        </div>
+      </div>
+      <figcaption style="font-size: 14px; line-height: 1.5; color: #3D4759"><strong style="color: #0E1525">2 · Pick new date.</strong> The current date stays visible as a reference next to the new one.</figcaption>
+    </figure>
+
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+      <div role="img" aria-label="Wireframe: impact review broken into expandable parts, one part open with before and after values" style="aspect-ratio: 16 / 10; background: #1A2238; border-radius: 14px; padding: 28px; box-sizing: border-box; display: flex; align-items: center; justify-content: center">
+        <div style="width: 82%; background: #FFFFFF; border-radius: 6px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+          <div style="width: 50%; height: 10px; background: #0E1525; border-radius: 3px"></div>
+          <div style="border: 1px solid #E3E7EE; border-radius: 4px; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px"><div style="display: flex; justify-content: space-between; align-items: center"><div style="width: 35%; height: 8px; background: #3D4759; border-radius: 2px"></div><div style="width: 10px; height: 10px; border-right: 2px solid #3D4759; border-bottom: 2px solid #3D4759; transform: rotate(-135deg)"></div></div>
+            <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><div style="padding: 8px; background: #F2F4F7; border-radius: 3px; display: flex; flex-direction: column; gap: 6px"><div style="height: 6px; width: 70%; background: #C9D0DC; border-radius: 2px"></div><div style="height: 6px; width: 50%; background: #C9D0DC; border-radius: 2px"></div></div><div style="padding: 8px; background: #E3E7FB; border: 1px solid #2B44D6; border-radius: 3px; display: flex; flex-direction: column; gap: 6px"><div style="height: 6px; width: 70%; background: #9AA8EE; border-radius: 2px"></div><div style="height: 6px; width: 50%; background: #9AA8EE; border-radius: 2px"></div></div></div></div>
+          <div style="border: 1px solid #E3E7EE; border-radius: 4px; padding: 10px 12px; display: flex; justify-content: space-between; align-items: center"><div style="width: 30%; height: 8px; background: #3D4759; border-radius: 2px"></div><div style="width: 10px; height: 10px; border-right: 2px solid #3D4759; border-bottom: 2px solid #3D4759; transform: rotate(45deg)"></div></div>
+          <div style="border: 1px solid #E3E7EE; border-radius: 4px; padding: 10px 12px; display: flex; justify-content: space-between; align-items: center"><div style="width: 40%; height: 8px; background: #3D4759; border-radius: 2px"></div><div style="width: 10px; height: 10px; border-right: 2px solid #3D4759; border-bottom: 2px solid #3D4759; transform: rotate(45deg)"></div></div>
+          <div style="padding: 10px 12px; background: #EAF2FF; border-radius: 4px; display: flex; justify-content: space-between"><div style="width: 30%; height: 8px; background: #1E4A8C; border-radius: 2px"></div><div style="width: 18%; height: 8px; background: #1E4A8C; border-radius: 2px"></div></div>
+        </div>
+      </div>
+      <figcaption style="font-size: 14px; line-height: 1.5; color: #3D4759"><strong style="color: #0E1525">3 · Review impact.</strong> The change is split into parts people can open one by one, with a single summary at the bottom.</figcaption>
+    </figure>
+
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+      <div role="img" aria-label="Wireframe: list after the change with the moved row highlighted and a success message" style="aspect-ratio: 16 / 10; background: #1A2238; border-radius: 14px; padding: 28px; box-sizing: border-box; display: flex; position: relative">
+        <div style="flex: 1; background: #FFFFFF; border-radius: 6px; display: flex; flex-direction: column; overflow: hidden">
+          <div style="padding: 14px 16px; border-bottom: 1px solid #E3E7EE"><div style="width: 120px; height: 10px; background: #0E1525; border-radius: 3px"></div></div>
+          <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding: 12px 16px; border-bottom: 1px solid #EEF1F5"><div style="height: 7px; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; width: 70%; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; width: 50%; background: #DCE1EA; border-radius: 2px"></div></div>
+          <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; align-items: center; padding: 12px 16px; border-bottom: 1px solid #EEF1F5; box-shadow: inset 3px 0 0 #2B44D6"><div style="height: 7px; background: #9AA8EE; border-radius: 2px"></div><div style="height: 7px; width: 70%; background: #9AA8EE; border-radius: 2px"></div><div style="height: 7px; background: #9AA8EE; border-radius: 2px"></div><div style="width: 54px; height: 16px; background: #E3E7FB; border-radius: 12px"></div></div>
+          <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding: 12px 16px"><div style="height: 7px; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; width: 60%; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; background: #DCE1EA; border-radius: 2px"></div><div style="height: 7px; width: 40%; background: #DCE1EA; border-radius: 2px"></div></div>
+        </div>
+        <div style="position: absolute; left: 50%; bottom: 44px; transform: translateX(-50%); display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: #0E1525; border: 1px solid #3D4759; border-radius: 6px">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A9C8FF" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg><div style="width: 120px; height: 7px; background: #C3CAD8; border-radius: 2px"></div><div style="width: 34px; height: 7px; background: #A9C8FF; border-radius: 2px"></div>
+        </div>
+      </div>
+      <figcaption style="font-size: 14px; line-height: 1.5; color: #3D4759"><strong style="color: #0E1525">4 · Confirm &amp; done.</strong> After confirming, the changed item is marked and a short message confirms the change.</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 80px 32px">
+  <div style="padding: 32px; background: #FFFFFF; border-radius: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px">
+    <div style="display: flex; flex-direction: column; gap: 8px; max-width: 680px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Want to know more?</p><p style="font-size: 20px; line-height: 1.5">I can’t show this product publicly, but I’m happy to talk through the process and decisions in an interview.</p></div>
+    <a href="mailto:snoka.design@gmail.com" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; background: #2B44D6; color: #FFFFFF; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 16px">Get in touch</a>
+  </div>
+</section>
+
+<section style="position: relative; overflow: hidden; background: #0E1525">
+  <div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none">
+    <span class="sh fl" style="width: 220px; height: 220px; right: -60px; top: -90px; background: #2B44D6; border-radius: 50%"></span>
+    <span class="sh sp" style="width: 64px; height: 64px; right: 30%; bottom: -20px; background: #C9DBFF; border-radius: 12px"></span>
+    <span class="sh fl" style="width: 40px; height: 40px; left: 45%; top: 24px; border: 2px solid #A9D6F5; border-radius: 50%"></span>
+  </div>
+  <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 64px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px">
+    <div style="display: flex; flex-direction: column; gap: 8px"><p style="font-size: 14px; color: #9AA4B8">Next project</p><p class="hd" style="font-size: 32px; font-weight: 900; color: #FFFFFF">UX research: analytics &amp; field interviews</p></div>
+    <a href="../projects/ux-research.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; background: #FFFFFF; color: #0E1525; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 16px">See next case study →</a>
+  </div>
+</section>
+
+<div id="totop-wrap" hidden>
+  <button type="button" class="totop" aria-label="Back to top" id="totop" style="position: fixed; right: 24px; bottom: 24px; z-index: 50; width: 56px; height: 56px; border: none; border-radius: 50%; background: #2B44D6; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 10px 24px rgba(14,21,37,0.25); transition: transform 0.15s">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+  </button>
+</div>
+</div>
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var totop = document.getElementById('totop-wrap');
+  function onScroll() { var y = window.scrollY || document.documentElement.scrollTop || 0; if (totop) totop.hidden = y <= 500; }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  var tt = document.getElementById('totop');
+  if (tt) tt.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
+})();
+</script>
+</body>
+</html>
