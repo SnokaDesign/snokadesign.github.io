@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap">
 <style>
-body{margin:0;background:#F2F4F7}
+body{margin:0;background:#E4E8EE}
 a{color:#2B44D6}a:hover{color:#1A2C9E}
 h1,h2,h3,p{margin:0}
 .hd{font-family:Lato,system-ui,sans-serif;font-weight:900}
@@ -102,11 +102,48 @@ section[id]{scroll-margin-top:64px}
 .work-sec article p{color:#AEB7C9!important}
 .work-sec article a{color:#A9C8FF}
 .work-sec a:hover,.work-sec a:focus{color:#FFFFFF}
+@media (min-width: 861px){.barin .hdr-nav a{min-height:68px!important}.barin>a{font-size:20px!important}}
+.work-sec article{cursor:pointer}.work-sec article a.card-link::after{content:"";position:absolute;inset:0;border-radius:20px;z-index:1}.work-sec article a.card-link:focus-visible{outline:none}.work-sec article:focus-within{outline:3px solid #7FA6FF;outline-offset:3px}
+
+.plist{display:flex;flex-direction:column;gap:10px}
+.prow{display:grid;grid-template-columns:64px minmax(0,1.15fr) 0 minmax(0,1fr) 48px;align-items:center;gap:0 24px;padding:16px 16px 16px 24px;background:#16203A;border:1px solid rgba(255,255,255,.08);border-radius:20px;color:#FFFFFF;text-decoration:none;transition:border-color .25s,background .25s,box-shadow .25s}
+.prow:hover,.prow:focus{color:#FFFFFF}
+.pnum{font-size:14px;color:#AEB7C9;font-variant-numeric:tabular-nums}
+.pnum{grid-column:1}.ptitle{grid-column:2}.pthumb{grid-column:3}.pcats{grid-column:4}.parrow{grid-column:5}
+.ptitle{display:flex;flex-direction:column;gap:6px;min-width:0}
+.ptitle h3{font-size:26px;line-height:1.2;font-weight:900;color:#FFFFFF}
+.pdesc{font-size:14px;line-height:1.5;color:#AEB7C9;display:none}
+.pthumb{display:none;width:220px;height:138px;border-radius:8px;overflow:hidden;background:#0E1525;position:relative}
+.pthumb>img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.pthumb>.pz{zoom:.3667;width:600px;pointer-events:none}
+.pthumb>.pz>[role=img]{border-radius:0!important}
+.pcats{display:none;flex-direction:column;gap:10px;min-width:0}
+.pcats b{font-size:13px;color:#FFFFFF}
+.ptags{display:flex;flex-wrap:wrap;gap:6px}
+.ptag{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:1px solid rgba(255,255,255,.22);border-radius:6px;font-size:12px;font-weight:700;color:#C3CAD8}
+.ptag.live{background:#2B44D6;border-color:#2B44D6;color:#FFFFFF}
+.ptag.nda{background:#0E1525;color:#FFFFFF}
+.parrow{width:46px;height:46px;border-radius:50%;border:1.5px solid #7FA6FF;color:#7FA6FF;display:inline-flex;align-items:center;justify-content:center;justify-self:end;transition:background .25s,color .25s,transform .25s}
+.plist:not(:hover):not(:focus-within) .prow:first-child,.prow:hover,.prow:focus-visible{grid-template-columns:64px minmax(0,1.15fr) 220px minmax(0,1fr) 48px;border-color:rgba(127,166,255,.55);box-shadow:0 0 0 1px rgba(127,166,255,.15),0 12px 32px rgba(0,0,0,.25);outline:none}
+.plist:not(:hover):not(:focus-within) .prow:first-child :is(.pthumb,.pdesc),.prow:hover :is(.pthumb,.pdesc),.prow:focus-visible :is(.pthumb,.pdesc){display:block}
+.plist:not(:hover):not(:focus-within) .prow:first-child .pcats,.prow:hover .pcats,.prow:focus-visible .pcats{display:flex}
+.plist:not(:hover):not(:focus-within) .prow:first-child .parrow,.prow:hover .parrow,.prow:focus-visible .parrow{background:#7FA6FF;color:#0E1525;transform:rotate(45deg)}
+@media (max-width: 860px){
+.prow,.plist:not(:hover):not(:focus-within) .prow:first-child,.prow:hover,.prow:focus-visible{grid-template-columns:96px minmax(0,1fr) 40px!important;gap:10px 14px;padding:12px}
+.pnum{grid-column:2;grid-row:1;font-size:12px}
+.pthumb,.plist .prow .pthumb{display:block!important;grid-column:1;grid-row:1/3;width:96px;height:72px}
+.pthumb>.pz{zoom:.16}
+.ptitle{grid-column:2;grid-row:2}.ptitle h3{font-size:18px}
+.pdesc{display:none!important}
+.pcats,.plist .prow .pcats{display:flex!important;grid-column:1/-1;grid-row:3}
+.pcats b{display:none}
+.parrow{grid-column:3;grid-row:1/3;width:38px;height:38px}
+}
 </style>
 <style>[hidden]{display:none!important}html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}</style>
 </head>
 <body>
-<div style="font-family: Lato, system-ui, sans-serif; color: #0E1525; background: #F2F4F7; width: 100%">
+<div style="font-family: Lato, system-ui, sans-serif; color: #0E1525; background: #E4E8EE; width: 100%">
 
 <div style="position: relative; background: #0E1525; color: #FFFFFF">
 <header class="hdr" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
@@ -154,96 +191,74 @@ section[id]{scroll-margin-top:64px}
     <p style="font-size: 16px; color: #3D4759; max-width: 360px">Od narzędzi wewnętrznych i bloga podróżniczego po badania nad dostępnością i grafiki targowe.</p>
   </div>
 
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 24px">
-    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
-      <div role="img" aria-label="Poglądowy wireframe okna potwierdzenia" style="width: 100%; aspect-ratio: 16 / 10; background: #1A2238; border-radius: 8px; display: flex; align-items: center; justify-content: center; padding: 32px; box-sizing: border-box">
+  <div class="plist">
+    <a class="prow" href="../pl/projekty/rescheduling.html">
+      <span class="pnum">[001]</span>
+      <div class="ptitle"><h3 class="hd">Przenoszenie terminów w wewnętrznym narzędziu operacyjnym</h3><span class="pdesc">Okna dialogowe, w których pracownicy przenoszą zaplanowane elementy na nowe terminy i widzą wszystkie skutki przed potwierdzeniem — na bazie firmowego design systemu.</span></div>
+      <span class="pthumb" aria-hidden="true"><span class="pz"><div aria-hidden="true" data-r="img" style="width: 100%; aspect-ratio: 16 / 10; background: #1A2238; border-radius: 8px; display: flex; align-items: center; justify-content: center; padding: 32px; box-sizing: border-box">
         <div style="width: 100%; max-width: 360px; background: #FFFFFF; border-radius: 2px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
           <div style="width: 55%; height: 10px; background: #0E1525; border-radius: 3px"></div>
           <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><div style="height: 56px; background: #F2F4F7; border-radius: 4px"></div><div style="height: 56px; background: #E3E7FB; border: 1.5px solid #2B44D6; border-radius: 4px"></div></div>
           <div style="height: 20px; background: #EAF2FF; border-radius: 4px"></div>
           <div style="display: flex; justify-content: flex-end; gap: 8px"><div style="width: 48px; height: 18px; background: #E3E7FB; border-radius: 3px"></div><div style="width: 60px; height: 18px; background: #2B44D6; border-radius: 3px"></div></div>
         </div>
-      </div>
-      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
-        <span style="align-self: flex-start; display: inline-flex"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #0E1525; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Objęte NDA</span></span>
-        <p style="font-size: 13px; font-weight: 700; color: #3D4759">Narzędzie wewnętrzne · Przepływy · Okna dialogowe</p>
-        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Przenoszenie terminów w wewnętrznym narzędziu operacyjnym</h3>
-        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">Okna dialogowe, w których pracownicy przenoszą zaplanowane elementy na nowe terminy i widzą wszystkie skutki przed potwierdzeniem — na bazie firmowego design systemu.</p>
-        <a href="../pl/projekty/rescheduling.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Zobacz case study →</a>
-      </div>
-    </article>
-    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
-      <div role="img" aria-label="Poglądowa tablica badawcza z pogrupowanymi karteczkami" style="width: 100%; aspect-ratio: 16 / 10; background: #1A2238; border-radius: 8px; padding: 32px; box-sizing: border-box; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start">
+      </div></span></span>
+      <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag nda">Objęte NDA</span><span class="ptag">Narzędzie wewnętrzne</span><span class="ptag">Przepływy</span><span class="ptag">Okna dialogowe</span></span></span>
+      <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+    </a>
+    <a class="prow" href="../pl/projekty/ux-research.html">
+      <span class="pnum">[002]</span>
+      <div class="ptitle"><h3 class="hd">Od analityki do sali sprzedaży</h3><span class="pdesc">Samodzielnie podłączona analityka w narzędziach wewnętrznych, raport z danych (GA, Clarity, Power BI) oraz wizyty w terenie i wywiady ze sprzedawcami, zamienione w uszeregowaną listę szybkich usprawnień dla zespołu produktowego.</span></div>
+      <span class="pthumb" aria-hidden="true"><span class="pz"><div aria-hidden="true" data-r="img" style="width: 100%; aspect-ratio: 16 / 10; background: #1A2238; border-radius: 8px; padding: 32px; box-sizing: border-box; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start">
         <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px"><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #C9DBFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div></div>
         <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding-top: 28px"><div style="aspect-ratio: 1; background: #7FA6FF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div></div>
         <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding-top: 10px"><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #C9DBFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div><div style="aspect-ratio: 1; background: #E3EEFF; border-radius: 3px"></div></div>
-      </div>
-      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
-        <span style="align-self: flex-start; display: inline-flex"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #0E1525; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Objęte NDA</span></span>
-        <p style="font-size: 13px; font-weight: 700; color: #3D4759">Badania UX · Analityka · Wywiady</p>
-        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Od analityki do sali sprzedaży</h3>
-        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">Samodzielnie podłączona analityka w narzędziach wewnętrznych, raport z danych (GA, Clarity, Power BI) oraz wizyty w terenie i wywiady ze sprzedawcami, zamienione w uszeregowaną listę szybkich usprawnień dla zespołu produktowego.</p>
-        <a href="../pl/projekty/ux-research.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Zobacz case study →</a>
-      </div>
-    </article>
-    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
-      <img src="../assets/app-concept.jpg" alt="Odręczny szkic koncepcji user flow aplikacji" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; object-position: center; background: #1E242C; border-radius: 8px">
-      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
-        <span style="align-self: flex-start; display: inline-flex"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #0E1525; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Objęte NDA</span></span>
-        <p style="font-size: 13px; font-weight: 700; color: #3D4759">Narzędzie wewnętrzne · Proces UX</p>
-        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Projektowanie aplikacji wewnętrznej od zera</h3>
-        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">Mój tok myślenia przy wewnętrznej aplikacji firmowej, przy której byłam od pierwszego dnia: struktura i user flow wypracowane z Product Ownerem. Finalne ekrany są objęte NDA.</p>
-        <a href="../pl/projekty/internal-app.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Zobacz case study →</a>
-      </div>
-    </article>
-    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
-      <img src="../assets/blog-hero.png" alt="Nowy nagłówek artykułu na blogu r.pl z trzema panelami zdjęć" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center; background: #E3E7FB; border-radius: 8px">
-      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
-        <span style="align-self: flex-start; display: inline-flex"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #2B44D6; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FFFFFF"></span>Działa na r.pl</span></span>
-        <p style="font-size: 13px; font-weight: 700; color: #3D4759">Rainbow Tours · Web · Redesign</p>
-        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Blog r.pl</h3>
-        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">Redesign bloga podróżniczego r.pl, zrobiony z drugim designerem — odświeżony układ oraz nowe funkcje i komponenty.</p>
-        <a href="../pl/projekty/blog-rpl.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Zobacz case study →</a>
-      </div>
-    </article>
-    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
-      <img src="../assets/vouchers-landing.jpg" alt="Landing page bonu podarunkowego" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 8px; background: #E3E7FB">
-      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
-        <span style="align-self: flex-start; display: inline-flex"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #2B44D6; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FFFFFF"></span>Działa na r.pl</span></span>
-        <p style="font-size: 13px; font-weight: 700; color: #3D4759">Rainbow Tours · Web · Mobile · Aplikacja</p>
-        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Zakup bonu podarunkowego online od początku do końca</h3>
-        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">Personalizacja, płatność, Thank You Page i maile potwierdzające na trzech platformach — z jedną czytelną nazwą produktu wszędzie.</p>
-        <a href="../pl/projekty/gift-vouchers.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Zobacz case study →</a>
-      </div>
-    </article>
-    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
-      <img src="../assets/faq-desktop.jpg" alt="Nowa strona FAQ" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 8px; background: #E3E7FB">
-      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
-        <span style="align-self: flex-start; display: inline-flex"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #2B44D6; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FFFFFF"></span>Działa na r.pl</span></span>
-        <p style="font-size: 13px; font-weight: 700; color: #3D4759">Rainbow Tours · Web · Mobile</p>
-        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">FAQ, które odpowiada, zanim ktoś zadzwoni</h3>
-        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">FAQ z wyszukiwarką na pierwszym planie, działające już na r.pl: czytelne kategorie, pasek kategorii przypięty podczas przewijania i pomocny ekran braku wyników.</p>
-        <a href="../pl/projekty/faq.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Zobacz case study →</a>
-      </div>
-    </article>
-    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
-      <img src="../assets/thesis-screens.png" alt="Ekrany aplikacji Friendly City: ładowanie, menu i słowniczek" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; object-position: center; background: #FFFFFF; border-radius: 8px">
-      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
-        <p style="font-size: 13px; font-weight: 700; color: #3D4759">Praca magisterska · Dostępność · Mobile</p>
-        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Friendly City — aplikacja mobilna dla osób niewidomych i słabowidzących</h3>
-        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">Zasady WCAG 3.0 zastosowane w prototypie mobilnym, przetestowanym z osobami słabowidzącymi, zakończone rekomendacjami dla programistów.</p>
-        <a href="../pl/projekty/friendly-city.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Zobacz case study →</a>
-      </div>
-    </article>
-    <article style="background: #FFFFFF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 20px">
-      <img src="../assets/omdexpo-port-polska.jpg" alt="Stoisko targowe Port Polska z odwiedzającymi" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center; background: #E3E7FB; border-radius: 8px">
-      <div style="display: flex; flex-direction: column; gap: 12px; padding: 0 8px 8px">
-        <p style="font-size: 13px; font-weight: 700; color: #3D4759">OMDEXPO Polska · Projektowanie graficzne · Animacja</p>
-        <h3 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Grafiki targowe dla OMDEXPO Polska</h3>
-        <p style="font-size: 16px; line-height: 1.55; color: #3D4759">Druk wielkoformatowy, materiały promocyjne, aplikacja HTML i krótkie animacje dla wystawców takich jak Polska Grupa Zbrojeniowa i Port Polska.</p>
-        <a href="../pl/projekty/omdexpo.html" style="font-weight: 700; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Zobacz case study →</a>
-      </div>
-    </article>
+      </div></span></span>
+      <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag nda">Objęte NDA</span><span class="ptag">Badania UX</span><span class="ptag">Analityka</span><span class="ptag">Wywiady</span></span></span>
+      <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+    </a>
+    <a class="prow" href="../pl/projekty/internal-app.html">
+      <span class="pnum">[003]</span>
+      <div class="ptitle"><h3 class="hd">Projektowanie aplikacji wewnętrznej od zera</h3><span class="pdesc">Mój tok myślenia przy wewnętrznej aplikacji firmowej, przy której byłam od pierwszego dnia: struktura i user flow wypracowane z Product Ownerem. Finalne ekrany są objęte NDA.</span></div>
+      <span class="pthumb" style="background: #1E242C"><img src="../assets/app-concept.jpg" alt="" loading="lazy" style="object-fit: contain; object-position: center"></span>
+      <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag nda">Objęte NDA</span><span class="ptag">Narzędzie wewnętrzne</span><span class="ptag">Proces UX</span></span></span>
+      <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+    </a>
+    <a class="prow" href="../pl/projekty/blog-rpl.html">
+      <span class="pnum">[004]</span>
+      <div class="ptitle"><h3 class="hd">Blog r.pl</h3><span class="pdesc">Redesign bloga podróżniczego r.pl, zrobiony z drugim designerem — odświeżony układ oraz nowe funkcje i komponenty.</span></div>
+      <span class="pthumb" style="background: #E3E7FB"><img src="../assets/blog-hero.png" alt="" loading="lazy" style="object-fit: cover; object-position: center"></span>
+      <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag live"><span style="width: 6px; height: 6px; border-radius: 50%; background: #FFFFFF"></span>Działa na r.pl</span><span class="ptag">Rainbow Tours</span><span class="ptag">Web</span><span class="ptag">Redesign</span></span></span>
+      <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+    </a>
+    <a class="prow" href="../pl/projekty/gift-vouchers.html">
+      <span class="pnum">[005]</span>
+      <div class="ptitle"><h3 class="hd">Zakup bonu podarunkowego online od początku do końca</h3><span class="pdesc">Personalizacja, płatność, Thank You Page i maile potwierdzające na trzech platformach — z jedną czytelną nazwą produktu wszędzie.</span></div>
+      <span class="pthumb" style="background: #E3E7FB"><img src="../assets/vouchers-landing.jpg" alt="" loading="lazy" style="object-fit: cover; object-position: top"></span>
+      <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag live"><span style="width: 6px; height: 6px; border-radius: 50%; background: #FFFFFF"></span>Działa na r.pl</span><span class="ptag">Rainbow Tours</span><span class="ptag">Web</span><span class="ptag">Mobile</span><span class="ptag">Aplikacja</span></span></span>
+      <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+    </a>
+    <a class="prow" href="../pl/projekty/faq.html">
+      <span class="pnum">[006]</span>
+      <div class="ptitle"><h3 class="hd">FAQ, które odpowiada, zanim ktoś zadzwoni</h3><span class="pdesc">FAQ z wyszukiwarką na pierwszym planie, działające już na r.pl: czytelne kategorie, pasek kategorii przypięty podczas przewijania i pomocny ekran braku wyników.</span></div>
+      <span class="pthumb" style="background: #E3E7FB"><img src="../assets/faq-desktop.jpg" alt="" loading="lazy" style="object-fit: cover; object-position: top"></span>
+      <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag live"><span style="width: 6px; height: 6px; border-radius: 50%; background: #FFFFFF"></span>Działa na r.pl</span><span class="ptag">Rainbow Tours</span><span class="ptag">Web</span><span class="ptag">Mobile</span></span></span>
+      <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+    </a>
+    <a class="prow" href="../pl/projekty/friendly-city.html">
+      <span class="pnum">[007]</span>
+      <div class="ptitle"><h3 class="hd">Friendly City — aplikacja mobilna dla osób niewidomych i słabowidzących</h3><span class="pdesc">Zasady WCAG 3.0 zastosowane w prototypie mobilnym, przetestowanym z osobami słabowidzącymi, zakończone rekomendacjami dla programistów.</span></div>
+      <span class="pthumb" style="background: #FFFFFF"><img src="../assets/thesis-screens.png" alt="" loading="lazy" style="object-fit: contain; object-position: center"></span>
+      <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag">Praca magisterska</span><span class="ptag">Dostępność</span><span class="ptag">Mobile</span></span></span>
+      <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+    </a>
+    <a class="prow" href="../pl/projekty/omdexpo.html">
+      <span class="pnum">[008]</span>
+      <div class="ptitle"><h3 class="hd">Grafiki targowe dla OMDEXPO Polska</h3><span class="pdesc">Druk wielkoformatowy, materiały promocyjne, aplikacja HTML i krótkie animacje dla wystawców takich jak Polska Grupa Zbrojeniowa i Port Polska.</span></div>
+      <span class="pthumb" style="background: #E3E7FB"><img src="../assets/omdexpo-port-polska.jpg" alt="" loading="lazy" style="object-fit: cover; object-position: center"></span>
+      <span class="pcats"><b>Kategorie</b><span class="ptags"><span class="ptag">OMDEXPO Polska</span><span class="ptag">Projektowanie graficzne</span><span class="ptag">Animacja</span></span></span>
+      <span class="parrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+    </a>
   </div>
 </section>
 </div>
@@ -272,23 +287,23 @@ section[id]{scroll-margin-top:64px}
   </div>
 </section>
 
-<div style="background: #E2E6ED">
+<div style="background: #D5DBE4">
 <section id="experience" style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; gap: 56px">
   <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
     <h2 class="hd" style="font-size: 36px; font-weight: 900">Doświadczenie</h2>
     <div style="display: flex; flex-direction: column">
-      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #C3CAD6"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Maj 2023 — obecnie</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">UX/UI Designer · Rainbow Tours S.A.</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Sekcje strony <a href="https://www.r.pl">r.pl</a> i aplikacji mobilnej, aplikacje dla pracowników, badania z użytkownikami i raporty z analityki.</p></div></div>
-      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #C3CAD6"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Gru 2025 — obecnie</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Specjalistka ds. projektowania graficznego · OMDEXPO Polska</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Wielkoformatowe grafiki targowe, materiały promocyjne, aplikacja HTML i krótkie animacje. Wśród klientów m.in. Polska Grupa Zbrojeniowa i Port Polska.</p></div></div>
-      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #C3CAD6"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Wrz 2022 — obecnie</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Asystentka / Wolontariuszka · Biuro Karier Politechniki Łódzkiej</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Strona mentoringowa prowadzona w CMS; koordynatorka social mediów Akademickich Targów Pracy 2023–2027.</p></div></div>
-      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #C3CAD6"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Lip — Wrz 2022</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Asystentka profesora (staż) · Uniwersytet w Oslo</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Badania nad grywalizacją w kursach uniwersyteckich.</p></div></div>
-      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #C3CAD6"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">2021 — 2022</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Visual Designer · Virtual Software House</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Obiekty 3D i testowanie gier VR/AR.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #B8C0CD"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Maj 2023 — obecnie</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">UX/UI Designer · Rainbow Tours S.A.</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Sekcje strony <a href="https://www.r.pl">r.pl</a> i aplikacji mobilnej, aplikacje dla pracowników, badania z użytkownikami i raporty z analityki.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #B8C0CD"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Gru 2025 — obecnie</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Specjalistka ds. projektowania graficznego · OMDEXPO Polska</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Wielkoformatowe grafiki targowe, materiały promocyjne, aplikacja HTML i krótkie animacje. Wśród klientów m.in. Polska Grupa Zbrojeniowa i Port Polska.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #B8C0CD"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Wrz 2022 — obecnie</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Asystentka / Wolontariuszka · Biuro Karier Politechniki Łódzkiej</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Strona mentoringowa prowadzona w CMS; koordynatorka social mediów Akademickich Targów Pracy 2023–2027.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #B8C0CD"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Lip — Wrz 2022</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Asystentka profesora (staż) · Uniwersytet w Oslo</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Badania nad grywalizacją w kursach uniwersyteckich.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #B8C0CD"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">2021 — 2022</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Visual Designer · Virtual Software House</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Obiekty 3D i testowanie gier VR/AR.</p></div></div>
       <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">2018 — 2022</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Magisterka, Informatyka Stosowana (UX i UI) · Politechnika Łódzka</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Praca: zastosowanie zasad WCAG 3.0 w prototypach aplikacji mobilnych dla osób ze średnią lub zaawansowaną dysfunkcją wzroku. Wcześniej: inżynier informatyki (Grafika komputerowa i multimedia).</p></div></div>
     </div>
     <h3 class="hd" style="font-size: 26px; font-weight: 900; margin: 32px 0 0">Szkolenia i certyfikaty</h3>
     <div style="display: flex; flex-direction: column">
-      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #C3CAD6"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Wrz 2026</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Facylitacja warsztatów</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Szkolenie 2-dniowe · Iga Mościchowska</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Planowanie i prowadzenie warsztatów — umiejętności, które wykorzystuję na własnych warsztatach UX.</p></div></div>
-      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #C3CAD6"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Lip 2024</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Warsztaty projektowe/UX metodą Design Thinking</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Webinar · Innovation Consulting, Mateusz Kaliszewski</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Prowadzenie warsztatów projektowych metodą Design Thinking: angażowanie interesariuszy i radzenie sobie z trudnymi sytuacjami na sali.</p></div></div>
-      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #C3CAD6"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Lis 2022</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Szkolenie UX/UI Designer</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">NobleProg Polska · 48 godzin, 8 dni</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Kompleksowe szkolenie UX/UI w ramach programu rozwojowego Politechniki Łódzkiej.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #B8C0CD"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Wrz 2026</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Facylitacja warsztatów</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Szkolenie 2-dniowe · Iga Mościchowska</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Planowanie i prowadzenie warsztatów — umiejętności, które wykorzystuję na własnych warsztatach UX.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #B8C0CD"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Lip 2024</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Warsztaty projektowe/UX metodą Design Thinking</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Webinar · Innovation Consulting, Mateusz Kaliszewski</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Prowadzenie warsztatów projektowych metodą Design Thinking: angażowanie interesariuszy i radzenie sobie z trudnymi sytuacjami na sali.</p></div></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid #B8C0CD"><p style="flex: 0 0 160px; font-size: 14px; color: #3D4759">Lis 2022</p><div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 17px; font-weight: 700">Szkolenie UX/UI Designer</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">NobleProg Polska · 48 godzin, 8 dni</p><p style="font-size: 15px; line-height: 1.5; color: #3D4759">Kompleksowe szkolenie UX/UI w ramach programu rozwojowego Politechniki Łódzkiej.</p></div></div>
     </div>
   </div>
   <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 24px">
