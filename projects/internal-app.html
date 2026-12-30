@@ -29,46 +29,56 @@ p[style*="font-size: 18px"],p[style*="font-size: 17px"]{font-size:16px!important
 [style*="minmax(440px"],[style*="minmax(0, 340px)"],[style*="minmax(0, 3fr)"]{grid-template-columns:1fr!important}
 [style*="padding: 0 32px"],[style*="32px 32px"],[style*="56px 32px"],[style*="80px 32px"],[style*="88px 32px"],[style*="96px 32px"],[style*="64px 32px"],[style*="48px 32px"],[style*="24px 32px"]{padding-left:20px!important;padding-right:20px!important}
 }
+
+.dk p a{color:#A9C8FF}.dk p a:hover,.dk p a:focus{color:#FFFFFF}
+.case-intro>*:not(:last-child){padding-left:20px;padding-right:20px}
+.fact{transition:border-color .2s,transform .2s}.fact:hover{border-color:rgba(127,166,255,.55);transform:translateY(-3px)}
+@media (max-width: 640px){.case-intro{padding-top:24px!important}.case-intro>*:not(:last-child){padding-left:12px;padding-right:12px}}
 </style>
 <style>[hidden]{display:none!important}html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}</style>
 </head>
 <body>
 <div style="font-family: Lato, system-ui, sans-serif; color: #0E1525; background: #F2F4F7; width: 100%">
 
+<div class="dk" style="background: #0E1525; color: #FFFFFF">
 <header style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 28px">
   <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
-  <a href="../index.html" class="hd" style="font-size: 20px; font-weight: 900; color: #0E1525; text-decoration: none">Snøka<span style="color: #7FA6FF">.</span>design</a>
-  <div role="group" aria-label="Language" style="display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid #C9D0DC; border-radius: 11px; background: #FFFFFF; font-size: 14px; font-weight: 700"><span aria-current="true" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; background: #0E1525; color: #FFFFFF">EN</span><a href="../pl/projekty/internal-app.html" lang="pl" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; color: #0E1525; text-decoration: none">PL</a></div>
+  <a href="../index.html" class="hd" style="font-size: 20px; font-weight: 900; color: #FFFFFF; text-decoration: none">Snøka<span style="color: #7FA6FF">.</span>design</a>
+  <div role="group" aria-label="Language" style="display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid rgba(255,255,255,0.35); border-radius: 11px; background: rgba(255,255,255,0.08); font-size: 14px; font-weight: 700"><span aria-current="true" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; background: #FFFFFF; color: #0E1525">EN</span><a href="../pl/projekty/internal-app.html" lang="pl" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; color: #FFFFFF; text-decoration: none">PL</a></div>
   </div>
 </header>
-<div style="position: sticky; top: 0; z-index: 40; background: #F2F4F7; border-top: 1px solid #D5DBE5; border-bottom: 1px solid #D5DBE5">
+</div>
+<div style="position: sticky; top: 0; z-index: 40; background: #0E1525; border-top: 1px solid rgba(255,255,255,0.12); border-bottom: 1px solid rgba(255,255,255,0.12)">
   <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px">
-  <a href="../index.html#work" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; color: #0E1525; text-decoration: none; font-weight: 700; font-size: 18px">
+  <a href="../index.html#work" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 18px">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>All work</a>
   </div>
 </div>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 56px; display: flex; flex-direction: column; gap: 28px">
-  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><p style="font-size: 14px; font-weight: 700; color: #2B44D6">Case study · Internal tool</p><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #0E1525; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Under NDA</span></div>
+<div class="dk" style="background: #0E1525; color: #FFFFFF">
+<section style="max-width: 1200px; margin: 0 auto; padding: 32px 32px 40px"><div class="case-intro" style="background: #16203A; border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 36px 12px 12px; display: flex; flex-direction: column; gap: 28px">
+  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><p style="font-size: 14px; font-weight: 700; color: #7FA6FF">Case study · Internal tool</p><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #0E1525; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.28); border-radius: 6px; font-size: 13px; font-weight: 700"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Under NDA</span></div>
   <h1 class="hd" style="font-size: 60px; line-height: 1.05; font-weight: 900; letter-spacing: -0.02em; max-width: 900px">Designing an internal app from scratch</h1>
-  <p style="font-size: 20px; line-height: 1.55; color: #3D4759; max-width: 760px">An internal company application I joined at the very start. The product is confidential and the final screens aren’t shown — this case study follows my thinking: how I structured the app and mapped its flows.</p>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: #D5DBE5; border-radius: 6px; overflow: hidden; margin-top: 12px">
-    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Role</p><p style="font-size: 17px; font-weight: 700">UX/UI Designer</p></div>
-    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Type</p><p style="font-size: 17px; font-weight: 700">Internal company project</p></div>
-    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Scope</p><p style="font-size: 17px; font-weight: 700">Architecture · User flow</p></div>
-    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Worked with</p><p style="font-size: 17px; font-weight: 700">Product Owner</p></div>
+  <p style="font-size: 20px; line-height: 1.55; color: #AEB7C9; max-width: 760px">An internal company application I joined at the very start. The product is confidential and the final screens aren’t shown — this case study follows my thinking: how I structured the app and mapped its flows.</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; margin-top: 12px">
+    <div class="fact" style="background: rgba(14,21,37,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #AEB7C9">Role</p><p style="font-size: 17px; font-weight: 700">UX/UI Designer</p></div>
+    <div class="fact" style="background: rgba(14,21,37,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #AEB7C9">Type</p><p style="font-size: 17px; font-weight: 700">Internal company project</p></div>
+    <div class="fact" style="background: rgba(14,21,37,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #AEB7C9">Scope</p><p style="font-size: 17px; font-weight: 700">Architecture · User flow</p></div>
+    <div class="fact" style="background: rgba(14,21,37,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #AEB7C9">Worked with</p><p style="font-size: 17px; font-weight: 700">Product Owner</p></div>
   </div>
+</div>
 </section>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 72px">
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 88px">
   <img src="../assets/app-concept.jpg" alt="Full concept sketch of the app: login, home, tariffs, products and people flows" style="display: block; width: 100%; height: auto; border-radius: 16px; background: #1E242C">
 </section>
+</div>
 
-<section style="background: #FFFFFF">
+<section class="dk" style="background: #16203A; color: #FFFFFF">
   <div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px">
-    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">01 · Architecture</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Structuring the app from scratch</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Because I was on the project from the beginning, I designed the information architecture myself — deciding what the app holds and how it is organised before any screen existed.</p></div>
-    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">02 · User flow</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Mapping how employees get things done</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">I mapped the user flows for the key tasks, and refined the specification in regular meetings with the Product Owner.</p></div>
-    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">03 · Iterate</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Sketches as conversation starters</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Every sketch fed the next meeting with the Product Owner: open questions were marked right on the board and settled before moving on.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #7FA6FF">01 · Architecture</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Structuring the app from scratch</h2><p style="font-size: 16px; line-height: 1.6; color: #AEB7C9">Because I was on the project from the beginning, I designed the information architecture myself — deciding what the app holds and how it is organised before any screen existed.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #7FA6FF">02 · User flow</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Mapping how employees get things done</h2><p style="font-size: 16px; line-height: 1.6; color: #AEB7C9">I mapped the user flows for the key tasks, and refined the specification in regular meetings with the Product Owner.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #7FA6FF">03 · Iterate</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Sketches as conversation starters</h2><p style="font-size: 16px; line-height: 1.6; color: #AEB7C9">Every sketch fed the next meeting with the Product Owner: open questions were marked right on the board and settled before moving on.</p></div>
   </div>
 </section>
 

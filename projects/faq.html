@@ -29,47 +29,57 @@ p[style*="font-size: 18px"],p[style*="font-size: 17px"]{font-size:16px!important
 [style*="minmax(440px"],[style*="minmax(0, 340px)"],[style*="minmax(0, 3fr)"]{grid-template-columns:1fr!important}
 [style*="padding: 0 32px"],[style*="32px 32px"],[style*="56px 32px"],[style*="80px 32px"],[style*="88px 32px"],[style*="96px 32px"],[style*="64px 32px"],[style*="48px 32px"],[style*="24px 32px"]{padding-left:20px!important;padding-right:20px!important}
 }
+
+.dk p a{color:#A9C8FF}.dk p a:hover,.dk p a:focus{color:#FFFFFF}
+.case-intro>*:not(:last-child){padding-left:20px;padding-right:20px}
+.fact{transition:border-color .2s,transform .2s}.fact:hover{border-color:rgba(127,166,255,.55);transform:translateY(-3px)}
+@media (max-width: 640px){.case-intro{padding-top:24px!important}.case-intro>*:not(:last-child){padding-left:12px;padding-right:12px}}
 </style>
 <style>[hidden]{display:none!important}html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}</style>
 </head>
 <body>
 <div style="font-family: Lato, system-ui, sans-serif; color: #0E1525; background: #F2F4F7; width: 100%">
 
+<div class="dk" style="background: #0E1525; color: #FFFFFF">
 <header style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 28px">
   <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
-  <a href="../index.html" class="hd" style="font-size: 20px; font-weight: 900; color: #0E1525; text-decoration: none">Snøka<span style="color: #7FA6FF">.</span>design</a>
-  <div role="group" aria-label="Language" style="display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid #C9D0DC; border-radius: 11px; background: #FFFFFF; font-size: 14px; font-weight: 700"><span aria-current="true" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; background: #0E1525; color: #FFFFFF">EN</span><a href="../pl/projekty/faq.html" lang="pl" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; color: #0E1525; text-decoration: none">PL</a></div>
+  <a href="../index.html" class="hd" style="font-size: 20px; font-weight: 900; color: #FFFFFF; text-decoration: none">Snøka<span style="color: #7FA6FF">.</span>design</a>
+  <div role="group" aria-label="Language" style="display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid rgba(255,255,255,0.35); border-radius: 11px; background: rgba(255,255,255,0.08); font-size: 14px; font-weight: 700"><span aria-current="true" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; background: #FFFFFF; color: #0E1525">EN</span><a href="../pl/projekty/faq.html" lang="pl" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; color: #FFFFFF; text-decoration: none">PL</a></div>
   </div>
 </header>
-<div style="position: sticky; top: 0; z-index: 40; background: #F2F4F7; border-top: 1px solid #D5DBE5; border-bottom: 1px solid #D5DBE5">
+</div>
+<div style="position: sticky; top: 0; z-index: 40; background: #0E1525; border-top: 1px solid rgba(255,255,255,0.12); border-bottom: 1px solid rgba(255,255,255,0.12)">
   <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px">
-  <a href="../index.html#work" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; color: #0E1525; text-decoration: none; font-weight: 700; font-size: 18px">
+  <a href="../index.html#work" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 18px">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>All work</a>
   </div>
 </div>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 56px; display: flex; flex-direction: column; gap: 28px">
-  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><p style="font-size: 14px; font-weight: 700; color: #2B44D6">Case study · Rainbow Tours · Web · Mobile</p><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #2B44D6; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FFFFFF"></span>Live on r.pl</span></div>
+<div class="dk" style="background: #0E1525; color: #FFFFFF">
+<section style="max-width: 1200px; margin: 0 auto; padding: 32px 32px 40px"><div class="case-intro" style="background: #16203A; border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 36px 12px 12px; display: flex; flex-direction: column; gap: 28px">
+  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><p style="font-size: 14px; font-weight: 700; color: #7FA6FF">Case study · Rainbow Tours · Web · Mobile</p><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; background: #2B44D6; color: #FFFFFF; border-radius: 6px; font-size: 13px; font-weight: 700"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FFFFFF"></span>Live on r.pl</span></div>
   <h1 class="hd" style="font-size: 60px; line-height: 1.05; font-weight: 900; letter-spacing: -0.02em; max-width: 900px">An FAQ that answers before people call</h1>
-  <p style="font-size: 20px; line-height: 1.55; color: #3D4759; max-width: 780px">A redesign of the r.pl “Frequently asked questions” page: a search-first layout, clear categories and a helpful dead end — so travellers find answers themselves instead of calling the contact centre.</p>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: #D5DBE5; border-radius: 6px; overflow: hidden; margin-top: 12px">
-    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Role</p><p style="font-size: 17px; font-weight: 700">UX/UI Designer</p></div>
-    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Platforms</p><p style="font-size: 17px; font-weight: 700">Desktop · Mobile</p></div>
-    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Scope</p><p style="font-size: 17px; font-weight: 700">Benchmark · IA · UI</p></div>
-    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Company</p><p style="font-size: 17px; font-weight: 700">Rainbow Tours S.A.</p></div>
+  <p style="font-size: 20px; line-height: 1.55; color: #AEB7C9; max-width: 780px">A redesign of the r.pl “Frequently asked questions” page: a search-first layout, clear categories and a helpful dead end — so travellers find answers themselves instead of calling the contact centre.</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; margin-top: 12px">
+    <div class="fact" style="background: rgba(14,21,37,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #AEB7C9">Role</p><p style="font-size: 17px; font-weight: 700">UX/UI Designer</p></div>
+    <div class="fact" style="background: rgba(14,21,37,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #AEB7C9">Platforms</p><p style="font-size: 17px; font-weight: 700">Desktop · Mobile</p></div>
+    <div class="fact" style="background: rgba(14,21,37,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #AEB7C9">Scope</p><p style="font-size: 17px; font-weight: 700">Benchmark · IA · UI</p></div>
+    <div class="fact" style="background: rgba(14,21,37,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #AEB7C9">Company</p><p style="font-size: 17px; font-weight: 700">Rainbow Tours S.A.</p></div>
   </div>
+</div>
 </section>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 72px">
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 88px">
   <img src="../assets/faq-desktop.jpg" alt="Final FAQ page on desktop with search, category chips and grouped questions" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border-radius: 16px; background: #E3E7FB; border: 1px solid #D5DBE5">
 </section>
+</div>
 
-<section style="background: #FFFFFF">
+<section class="dk" style="background: #16203A; color: #FFFFFF">
   <div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px">
-    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">01 · Benchmark</p><h2 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">Learning from others</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">I collected and compared FAQ and help pages from other travel and e-commerce sites to see what makes answers easy to find.</p></div>
-    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">02 · Structure</p><h2 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">Topics you can scan</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Questions are grouped into clear categories with icons and short descriptions, and chips at the top jump straight to a topic.</p></div>
-    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">03 · Sticky search</p><h2 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">Navigation that stays with you</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">When you scroll down, the category bar stays pinned at the top, with the current topic highlighted and a “Back to search” link.</p></div>
-    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">04 · Edge cases</p><h2 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">No dead ends</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">When search finds nothing, the page suggests popular topics and leads back to all questions instead of leaving people stuck.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #7FA6FF">01 · Benchmark</p><h2 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">Learning from others</h2><p style="font-size: 16px; line-height: 1.6; color: #AEB7C9">I collected and compared FAQ and help pages from other travel and e-commerce sites to see what makes answers easy to find.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #7FA6FF">02 · Structure</p><h2 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">Topics you can scan</h2><p style="font-size: 16px; line-height: 1.6; color: #AEB7C9">Questions are grouped into clear categories with icons and short descriptions, and chips at the top jump straight to a topic.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #7FA6FF">03 · Sticky search</p><h2 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">Navigation that stays with you</h2><p style="font-size: 16px; line-height: 1.6; color: #AEB7C9">When you scroll down, the category bar stays pinned at the top, with the current topic highlighted and a “Back to search” link.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #7FA6FF">04 · Edge cases</p><h2 class="hd" style="font-size: 24px; line-height: 1.2; font-weight: 900">No dead ends</h2><p style="font-size: 16px; line-height: 1.6; color: #AEB7C9">When search finds nothing, the page suggests popular topics and leads back to all questions instead of leaving people stuck.</p></div>
   </div>
 </section>
 

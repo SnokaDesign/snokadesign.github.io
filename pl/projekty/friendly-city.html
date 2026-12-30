@@ -29,46 +29,56 @@ p[style*="font-size: 18px"],p[style*="font-size: 17px"]{font-size:16px!important
 [style*="minmax(440px"],[style*="minmax(0, 340px)"],[style*="minmax(0, 3fr)"]{grid-template-columns:1fr!important}
 [style*="padding: 0 32px"],[style*="32px 32px"],[style*="56px 32px"],[style*="80px 32px"],[style*="88px 32px"],[style*="96px 32px"],[style*="64px 32px"],[style*="48px 32px"],[style*="24px 32px"]{padding-left:20px!important;padding-right:20px!important}
 }
+
+.dk p a{color:#A9C8FF}.dk p a:hover,.dk p a:focus{color:#FFFFFF}
+.case-intro>*:not(:last-child){padding-left:20px;padding-right:20px}
+.fact{transition:border-color .2s,transform .2s}.fact:hover{border-color:rgba(127,166,255,.55);transform:translateY(-3px)}
+@media (max-width: 640px){.case-intro{padding-top:24px!important}.case-intro>*:not(:last-child){padding-left:12px;padding-right:12px}}
 </style>
 <style>[hidden]{display:none!important}html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}</style>
 </head>
 <body>
 <div style="font-family: Lato, system-ui, sans-serif; color: #0E1525; background: #F2F4F7; width: 100%">
 
+<div class="dk" style="background: #0E1525; color: #FFFFFF">
 <header style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 28px">
   <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
-  <a href="../../pl/index.html" class="hd" style="font-size: 20px; font-weight: 900; color: #0E1525; text-decoration: none">Snøka<span style="color: #7FA6FF">.</span>design</a>
-  <div role="group" aria-label="Język" style="display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid #C9D0DC; border-radius: 11px; background: #FFFFFF; font-size: 14px; font-weight: 700"><a href="../../projects/friendly-city.html" lang="en" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; color: #0E1525; text-decoration: none">EN</a><span aria-current="true" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; background: #0E1525; color: #FFFFFF">PL</span></div>
+  <a href="../../pl/index.html" class="hd" style="font-size: 20px; font-weight: 900; color: #FFFFFF; text-decoration: none">Snøka<span style="color: #7FA6FF">.</span>design</a>
+  <div role="group" aria-label="Język" style="display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid rgba(255,255,255,0.35); border-radius: 11px; background: rgba(255,255,255,0.08); font-size: 14px; font-weight: 700"><a href="../../projects/friendly-city.html" lang="en" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; color: #FFFFFF; text-decoration: none">EN</a><span aria-current="true" style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 36px; padding: 0 10px; border-radius: 8px; background: #FFFFFF; color: #0E1525">PL</span></div>
   </div>
 </header>
-<div style="position: sticky; top: 0; z-index: 40; background: #F2F4F7; border-top: 1px solid #D5DBE5; border-bottom: 1px solid #D5DBE5">
+</div>
+<div style="position: sticky; top: 0; z-index: 40; background: #0E1525; border-top: 1px solid rgba(255,255,255,0.12); border-bottom: 1px solid rgba(255,255,255,0.12)">
   <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px">
-  <a href="../../pl/index.html#work" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; color: #0E1525; text-decoration: none; font-weight: 700; font-size: 18px">
+  <a href="../../pl/index.html#work" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 18px">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>Wszystkie projekty</a>
   </div>
 </div>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 56px; display: flex; flex-direction: column; gap: 28px">
-  <p style="font-size: 14px; font-weight: 700; color: #2B44D6">Case study · Praca magisterska · Dostępność</p>
+<div class="dk" style="background: #0E1525; color: #FFFFFF">
+<section style="max-width: 1200px; margin: 0 auto; padding: 32px 32px 40px"><div class="case-intro" style="background: #16203A; border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 36px 12px 12px; display: flex; flex-direction: column; gap: 28px">
+  <p style="font-size: 14px; font-weight: 700; color: #7FA6FF">Case study · Praca magisterska · Dostępność</p>
   <h1 class="hd" style="font-size: 60px; line-height: 1.05; font-weight: 900; letter-spacing: -0.02em; max-width: 900px">Friendly City — aplikacja mobilna dla osób niewidomych i słabowidzących</h1>
-  <p style="font-size: 20px; line-height: 1.55; color: #3D4759; max-width: 760px">Technologia często nie jest projektowana z myślą o osobach z niepełnosprawnościami, różnicami poznawczymi czy potrzebami związanymi z wiekiem. Moja praca magisterska miała to zmienić dla jednej grupy — osób niewidomych i słabowidzących — przez rozmowę z nimi i słuchanie.</p>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: #D5DBE5; border-radius: 6px; overflow: hidden; margin-top: 12px">
-    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Rola</p><p style="font-size: 17px; font-weight: 700">UX/UI Designer</p></div>
-    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Typ</p><p style="font-size: 17px; font-weight: 700">Projekt studencki</p></div>
-    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Uczelnia</p><p style="font-size: 17px; font-weight: 700">Politechnika Łódzka</p></div>
-    <div style="background: #FFFFFF; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #3D4759">Rok</p><p style="font-size: 17px; font-weight: 700">2022</p></div>
+  <p style="font-size: 20px; line-height: 1.55; color: #AEB7C9; max-width: 760px">Technologia często nie jest projektowana z myślą o osobach z niepełnosprawnościami, różnicami poznawczymi czy potrzebami związanymi z wiekiem. Moja praca magisterska miała to zmienić dla jednej grupy — osób niewidomych i słabowidzących — przez rozmowę z nimi i słuchanie.</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; margin-top: 12px">
+    <div class="fact" style="background: rgba(14,21,37,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #AEB7C9">Rola</p><p style="font-size: 17px; font-weight: 700">UX/UI Designer</p></div>
+    <div class="fact" style="background: rgba(14,21,37,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #AEB7C9">Typ</p><p style="font-size: 17px; font-weight: 700">Projekt studencki</p></div>
+    <div class="fact" style="background: rgba(14,21,37,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #AEB7C9">Uczelnia</p><p style="font-size: 17px; font-weight: 700">Politechnika Łódzka</p></div>
+    <div class="fact" style="background: rgba(14,21,37,0.35); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 700; color: #AEB7C9">Rok</p><p style="font-size: 17px; font-weight: 700">2022</p></div>
   </div>
+</div>
 </section>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 72px">
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 88px">
     <img src="../../assets/thesis-title.png" alt="Strona tytułowa pracy magisterskiej o WCAG 3.0 i prototypach mobilnych dla osób z dysfunkcją wzroku" style="display: block; width: 100%; height: auto; border-radius: 16px; background: #FFFFFF">
 </section>
+</div>
 
-<section style="background: #FFFFFF">
+<section class="dk" style="background: #16203A; color: #FFFFFF">
   <div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px">
-    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">01 · Analiza i badania UX</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Projekt oparty na wytycznych</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Wytyczne dostępności, heurystyki, persony, zasady WCAG 3.0, funkcje dostępności systemów mobilnych i benchmark dwóch aplikacji podróżniczych.</p></div>
-    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">02 · Aplikacja Friendly City</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Projektowanie i testy z prawdziwymi użytkownikami</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Prototyp aplikacji mobilnej dla osób ze średnią i zaawansowaną dysfunkcją wzroku — narzędzia i technologie, ekrany oraz badania z osobami słabowidzącymi.</p></div>
-    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #2B44D6">03 · Wyniki</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Rekomendacje dla programistów</h2><p style="font-size: 16px; line-height: 1.6; color: #3D4759">Analiza wyników badań przełożona na konkretne rekomendacje, które programiści mogą wdrożyć, żeby aplikacja była bardziej dostępna.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #7FA6FF">01 · Analiza i badania UX</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Projekt oparty na wytycznych</h2><p style="font-size: 16px; line-height: 1.6; color: #AEB7C9">Wytyczne dostępności, heurystyki, persony, zasady WCAG 3.0, funkcje dostępności systemów mobilnych i benchmark dwóch aplikacji podróżniczych.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #7FA6FF">02 · Aplikacja Friendly City</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Projektowanie i testy z prawdziwymi użytkownikami</h2><p style="font-size: 16px; line-height: 1.6; color: #AEB7C9">Prototyp aplikacji mobilnej dla osób ze średnią i zaawansowaną dysfunkcją wzroku — narzędzia i technologie, ekrany oraz badania z osobami słabowidzącymi.</p></div>
+    <div style="display: flex; flex-direction: column; gap: 14px"><p class="hd" style="font-size: 15px; font-weight: 900; color: #7FA6FF">03 · Wyniki</p><h2 class="hd" style="font-size: 26px; line-height: 1.2; font-weight: 900">Rekomendacje dla programistów</h2><p style="font-size: 16px; line-height: 1.6; color: #AEB7C9">Analiza wyników badań przełożona na konkretne rekomendacje, które programiści mogą wdrożyć, żeby aplikacja była bardziej dostępna.</p></div>
   </div>
 </section>
 
