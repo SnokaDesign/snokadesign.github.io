@@ -2,14 +2,16 @@
 
 **Live portfolio: [snokadesign.github.io](https://snokadesign.github.io)** · [Polska wersja](https://snokadesign.github.io/pl/)
 
-UX/UI designer based in Łódź, Poland. 3+ years designing web, mobile and internal tools in travel e-commerce, with a master’s in accessible design (WCAG 3.0). I combine UX research and analytics (Google Analytics, Microsoft Clarity, Power BI) with hands-on UI work on design systems, and I run UX workshops.
+UX/UI Designer | Product Designer | UX Designer based in Łódź, Poland, open to remote or hybrid work.
+
+3+ years of in-house product design in travel e-commerce at Rainbow Tours — web, mobile web, native app and internal tools, with 20–30 design projects a year in an Agile team. MSc in Applied Computer Science (User Interfaces & Usability Research) with a thesis on accessible mobile design (WCAG 3.0). I combine UX research and analytics (Google Analytics, Microsoft Clarity, Power BI — analytics I connected to internal tools myself) with hands-on UI work in company design systems, interactive prototypes in Figma and as Claude artifacts, and UX workshops.
 
 ## Selected case studies
 
 | Project | Type |
 | --- | --- |
 | Rescheduling flow for an internal operations tool | Internal tool · NDA |
-| From analytics to the sales floor | UX research · NDA |
+| From analytics to the sales floor | UX research · NDA · quick fixes implemented |
 | Designing an internal app from scratch | UX process · NDA |
 | Blog r.pl | Web redesign · live |
 | Buying a gift voucher online | Web, mobile, app · live |
@@ -19,12 +21,19 @@ UX/UI designer based in Łódź, Poland. 3+ years designing web, mobile and inte
 
 Projects under NDA are described without confidential names, data or screens.
 
+## Skills
+
+- **UX research:** user research, user interviews, user testing, contextual inquiry, competitive analysis, heuristic evaluation, accessibility audits (WCAG)
+- **UX & UI design:** information architecture, user flows, wireframing, interactive prototypes, UI design, responsive and mobile-first design, design systems, design tokens
+- **Collaboration:** Agile, cross-functional teams, design handoff to developers, stakeholder management, workshop facilitation
+- **Tools:** Figma (components, variants, Auto Layout), FigJam, Adobe XD, Photoshop, Illustrator, InDesign, After Effects, Miro, Asana, ClickUp, Trello, Wix, Claude
+
 ## Contact
 
 - Email: [snoka.design@gmail.com](mailto:snoka.design@gmail.com)
-- LinkedIn: [kinga-kudelska-creativ](https://pl.linkedin.com/in/kinga-kudelska-creativ)
+- LinkedIn: [kinga-kudelska-creativ](https://www.linkedin.com/in/kinga-kudelska-creativ)
 
-Open to UX/UI roles, remote or hybrid.
+Open to Product Designer, UX/UI Designer and UX Designer roles, remote or hybrid.
 
 ---
 
