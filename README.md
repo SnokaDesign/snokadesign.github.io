@@ -4,7 +4,7 @@
 
 UX/UI Designer | Product Designer | UX Designer based in Łódź, Poland, open to remote or hybrid work.
 
-3+ years of in-house product design in travel e-commerce at Rainbow Tours — web, mobile web, native app and internal tools, with 20–30 design projects a year in an Agile team. MSc in Applied Computer Science (User Interfaces & Usability Research) with a thesis on accessible mobile design (WCAG 3.0). I combine UX research and analytics (Google Analytics, Microsoft Clarity, Power BI — analytics I connected to internal tools myself) with hands-on UI work in company design systems, interactive prototypes in Figma and as Claude artifacts, and UX workshops.
+3+ years of in-house product design in travel e-commerce at Rainbow Tours: web, mobile web, native app and internal tools, with 20–30 design projects a year in an Agile team. MSc in Applied Computer Science (User Interfaces & Usability Research) with a thesis on accessible mobile design (WCAG 3.0). I combine UX research and analytics (Google Analytics, Microsoft Clarity, Power BI; analytics I connected to internal tools myself) with hands-on UI work in company design systems, interactive prototypes in Figma and as Claude artifacts, and UX workshops.
 
 ## Selected case studies
 
